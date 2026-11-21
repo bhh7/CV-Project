@@ -1,0 +1,7 @@
+{
+  "scene": "Re10k-1",
+  "frame": "00135",
+  "selection": "Middle chronological development target; no score-based selection",
+  "development_only": true,
+  "width_policy": "Waymo 512x344; Re10k/DL3DV 256x256; native metric resolutions differ"
+}

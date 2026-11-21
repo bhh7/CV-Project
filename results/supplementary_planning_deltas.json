@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "Dl3dv-2",
+    "active_minus_fixed": {
+      "PSNR": -0.0072422027587890625,
+      "SSIM": -0.0001646280288696289,
+      "LPIPS": 0.0001729428768157959
+    },
+    "active_better_all_three": false,
+    "active_minus_original_alpha": {
+      "PSNR": -0.0035228729248046875,
+      "SSIM": -0.00012820959091186523,
+      "LPIPS": -9.447336196899414e-06
+    },
+    "original_round3_view_count": 4,
+    "new_round3_view_count": 4,
+    "original_comparison_matched_view_count": true,
+    "caution": "Old alpha result is descriptive; only active-vs-fixed here is a matched planning comparison. Re10k old-alpha uses two new views versus four here."
+  },
+  {
+    "scene": "Re10k-1",
+    "active_minus_fixed": {
+      "PSNR": 0.012076377868652344,
+      "SSIM": 0.000957876443862915,
+      "LPIPS": 0.00016835331916809082
+    },
+    "active_better_all_three": false,
+    "active_minus_original_alpha": {
+      "PSNR": 0.009526252746582031,
+      "SSIM": 0.0006892681121826172,
+      "LPIPS": 0.0001302957534790039
+    },
+    "original_round3_view_count": 2,
+    "new_round3_view_count": 4,
+    "original_comparison_matched_view_count": false,
+    "caution": "Old alpha result is descriptive; only active-vs-fixed here is a matched planning comparison. Re10k old-alpha uses two new views versus four here."
+  },
+  {
+    "scene": "Waymo-405841",
+    "active_minus_fixed": {
+      "PSNR": -3.814697265625e-06,
+      "SSIM": 6.73532485961914e-05,
+      "LPIPS": 7.092952728271484e-06
+    },
+    "active_better_all_three": false,
+    "active_minus_original_alpha": {
+      "PSNR": 0.0022869110107421875,
+      "SSIM": 7.796287536621094e-05,
+      "LPIPS": 6.4849853515625e-05
+    },
+    "original_round3_view_count": 4,
+    "new_round3_view_count": 4,
+    "original_comparison_matched_view_count": true,
+    "caution": "Old alpha result is descriptive; only active-vs-fixed here is a matched planning comparison. Re10k old-alpha uses two new views versus four here."
+  }
+]

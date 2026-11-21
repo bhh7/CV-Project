@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "experiment": "part3_main_controls_20261120",
+  "route": "Frozen existing Part2 i3dgs sparse leaf export + GeoQuery + Gaussian refinement",
+  "scenes": [
+    "Re10k-1",
+    "Dl3dv-2",
+    "Waymo-405841"
+  ],
+  "baseline_steps": 0,
+  "round_steps": 2000,
+  "rounds": 2,
+  "seed": 0,
+  "position_lr_max_steps": 4000,
+  "densify_until": 0,
+  "max_gaussians": 180000,
+  "pseudo_weight": 0.1,
+  "pseudo_step_fraction": 0.25,
+  "targets_per_round": 4,
+  "generated_long_edge": 512,
+  "minimum_accepted_pixel_fraction": 0.01,
+  "consistency": {
+    "min_alpha": 0.5,
+    "relative_depth": 0.1,
+    "max_photo": 0.25
+  },
+  "reference_depth": "Current reconstructed Gaussian expected camera-Z and alpha; training views only",
+  "test_protocol": "Original fixed test names/resolution; single sparse-train global Sim3; no test optimization",
+  "metrics": "float32 full RGB; mean per-image PSNR; GS Gaussian11 sigma1.5 zero-pad5 SSIM; LPIPS VGG v0.1 explicit 2*x-1 normalize=False",
+  "control": "Independent cumulative real-only 2000/4000 updates from a shared scene-specific Round0",
+  "part2_status": "Reuse user-authorized teammate Part2 i3dgs models and exact original sparse input history",
+  "import_policy": "All hierarchy leaves, same global raw Gaussian parameters, SH layout conversion only; hierarchy LOD replaced by fixed finest leaf set",
+  "optimizer_policy": "Part2 saved scene has no Adam history; initialize fresh Adam for all Part3 branches identically",
+  "no_generation_improvement_guaranteed": true,
+  "generation": "Round1 frozen shared cache; each branch regenerates Round2 from its own Round1 checkpoint",
+  "sampling": "Shared precomputed per-round real-camera choices at every global slot; pseudo replaces every fourth global update",
+  "branches": {
+    "control": "2000 real updates per round",
+    "gated": "1500 real + 500 pseudo, original consistency weights / view acceptance",
+    "direct": "1500 real + 500 pseudo, accept all finite generated views / unit pixel weights"
+  },
+  "reuse_policy": "Exact hash-bound checkpoints and caches; never rewrite historical configuration/checkpoints",
+  "corrected_re10k": "Ten saved estimated keyframes; reuse first round and independent gated second round from paired experiment",
+  "claims": "Matched optimizer update counts and common real slots, not matched real supervision or total compute; one seed",
+  "topology": "Frozen finest leaf set; no densification, camera/exposure optimization or Part2 re-estimation"
+}

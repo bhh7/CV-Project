@@ -1,0 +1,6 @@
+# CPU-only result inspection, plotting and geometry smoke tests.
+# GPU training has separate upstream CUDA/PyTorch requirements; see docs/reproduction.md.
+numpy>=1.26,<3
+Pillow>=10,<13
+matplotlib>=3.8,<4
+opencv-python-headless>=4.9,<5

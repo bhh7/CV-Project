@@ -1,0 +1,498 @@
+{
+  "release_date": "2026-11-21",
+  "entries": [
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/course_data.py",
+      "source_sha256": "af1d0cb31e20d3c86c0dd75fa3c0ab032d8a3424ec72457fc390d5416473d02a",
+      "public_file": "src/part1/course_data.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/foundation.py",
+      "source_sha256": "2cb43d26231e8ab1d259bf3915ae36fc9fb9c43617a995df6c8537b64a96fc86",
+      "public_file": "src/part1/foundation.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/geometry.py",
+      "source_sha256": "135b3b35a79cb6a9a6ce04c5af30373854ce2b8a85a90bb857135163d84a029c",
+      "public_file": "src/part1/geometry.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/gs_entry.py",
+      "source_sha256": "c8c76e4c1d6ccce4cf7de40912455f42d3435339b067a6772b717387a200716e",
+      "public_file": "src/part1/gs_entry.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/modelscope_weights.py",
+      "source_sha256": "d9c45f0237f53c5d8900b999a2a969d7f4c2178c942e63df9b26d423516d3c57",
+      "public_file": "src/part1/modelscope_weights.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/pipeline.py",
+      "source_sha256": "37787cd9811816d9d6418ab5f878dc4a316b8a5513cdc9f8f8e3894c3b1e715b",
+      "public_file": "src/part1/pipeline.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/__init__.py",
+      "source_sha256": "0e674e3f8d64d91274171c82a7a4fc9e59707aaa49397594ff5a73c474a65b3e",
+      "public_file": "src/part1/__init__.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part1/__main__.py",
+      "source_sha256": "9fb9f6e8f2a2f0afa774694ef5495fe43230541b0ff47e8cf3796c3949286d71",
+      "public_file": "src/part1/__main__.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part3/geoquery_adapter.py",
+      "source_sha256": "2b92a81a2b89cf17e0242989db383b312eb7f92082c12d4ae4300c5c90997430",
+      "public_file": "src/part3/geoquery_adapter.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part3/i3dgs_import.py",
+      "source_sha256": "30ac47fe3d3f39624bde03fb9a6e04dd49f369da2d877684c586548cf67dd6cf",
+      "public_file": "src/part3/i3dgs_import.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part3/protocol.py",
+      "source_sha256": "c10f5b05b08e726d3992e2553a55082be7a4666fa676068db99cd9c55b880015",
+      "public_file": "src/part3/protocol.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part3/view_planning.py",
+      "source_sha256": "a6c0a1225d410a2083226f0d96015c5525ad97d8dd81eef749d1216d0554c516",
+      "public_file": "src/part3/view_planning.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/src/part3/__init__.py",
+      "source_sha256": "8d35cf274240b0229b4bcbaddece3a52d1597bb8f48b2b574ab29ecb4e7dbc70",
+      "public_file": "src/part3/__init__.py",
+      "transformation": "Unchanged project source; line endings normalized"
+    },
+    {
+      "source_id": "hpc/part3_reference_diagnostic_20261121/source_snapshot_v2/scripts/run_part3_server_checked_20261119.py",
+      "source_sha256": "77f67143e92c66f095406310162a8fb7a5bd04929ba298397b744f1f5ba465cf",
+      "public_file": "scripts/run_part3_server_checked_20261119.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/source_snapshot/scripts/run_re10k_paired_20261120.py",
+      "source_sha256": "0631befd287eeeef2d860086ba40614f5b4ce25d5f47cbdbf9d7ed3778f551ef",
+      "public_file": "scripts/run_re10k_paired_20261120.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_main_controls_20261120/run_main_controls.py",
+      "source_sha256": "d99c10e80ad2cba9137231d3a6eafa059127ab24776789b442ebee9fd7270a96",
+      "public_file": "scripts/run_main_controls_20261120.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_seed_repeats_20261120/run_seed_repeats.py",
+      "source_sha256": "b6a644e251bf20bf60a688dd970fc0d21e98b468b43ab92c4bd75085b751d730",
+      "public_file": "scripts/run_seed_repeats_20261120.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_reference_diagnostic_20261121/diagnostic.py",
+      "source_sha256": "4ad9ce78849535b5352b1ba9e35dc63464aefa61df790a1bb10e6716a550dab6",
+      "public_file": "scripts/reference_diagnostic.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_reference_diagnostic_20261121/geometry_checks.py",
+      "source_sha256": "ce8631d8617828c3ce9d92af485d5b4259180298d2da43df1cd299700386f3da",
+      "public_file": "scripts/geometry_checks.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part3_reference_diagnostic_20261121/da3_depth.py",
+      "source_sha256": "5815e4484bc55ffc31c0b956d9cd3fde793aa81bcb133fa155e98fd1c465b443",
+      "public_file": "scripts/da3_depth.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "hpc/part2_refinement_20261119/launch_refinement.py",
+      "source_sha256": "5ffe0fe8009ac0ab735087f8ef605199c9ce08bedf2d978b95ec8950a227e232",
+      "public_file": "scripts/launch_i3dgs_refinement.py",
+      "transformation": "Private deployment paths replaced by repository-relative paths or required environment/CLI inputs; algorithm and safety checks retained"
+    },
+    {
+      "source_id": "results/verified_20261116/part1_main.csv",
+      "source_sha256": "d813049d16f32818fe3c7fb53d2aa3a4cdb86f03ae2d2d94666b8d89496fd32a",
+      "public_file": "results/part1_final.csv",
+      "transformation": "Only three corrected-source Re10k rows; other 18 values supplied by team re-evaluation in conversation"
+    },
+    {
+      "source_id": "results/verified_20261116/part2_main.csv",
+      "source_sha256": "91eb9cbbaccfb6fbc2be195abc06d653e41e2cf214e8e6d44c18d4b616921229",
+      "public_file": "results/part2_baseline.csv",
+      "transformation": "Historical full/sparse baseline retained, including 5/10 Re10k sparse cameras; cohort explicitly labelled"
+    },
+    {
+      "source_id": "run_backups/part3_main_controls_20261120/20261120_161817_290568_all_validate_r0_initial_v1_320452/artifacts/results.json",
+      "source_sha256": "123d7f478cf7d76cbc9c5e0c55cb3bc82fb24dc684b07e9528ed15631037c5cc",
+      "public_file": "results/part3_main.csv",
+      "transformation": "Extract validated metric rows and checkpoint hashes; omit private paths"
+    },
+    {
+      "source_id": "run_backups/part3_seed_repeats_20261120/20261120_220908_373080_all_s0_validate_r0_initial_v1_c15b32/artifacts/results.json",
+      "source_sha256": "eccd770dd90095f6ecbe88ec3d6ea732c205b83ca0662a84e99bc5d098234209",
+      "public_file": "results/part3_seed_repeats.csv",
+      "transformation": "Extract validated metric rows and checkpoint hashes; omit private paths"
+    },
+    {
+      "source_id": "hpc/part3_reference_diagnostic_20261121/results_v2.json",
+      "source_sha256": "f2bb85ade1d9fc9ed1b27aaab861ed9bfc8d7efdd4d6ac0aa93ad80e3fdbe145",
+      "public_file": "results/part3_development_per_image.csv",
+      "transformation": "99 development-only comparisons; means grouped by scene and variant"
+    },
+    {
+      "source_id": "team_handoff/02_planning/metrics.json",
+      "source_sha256": "850999aa3230e1a00c971387e74aeb01190298c8365d3429db78e1672031ff91",
+      "public_file": "results/supplementary_planning.csv",
+      "transformation": "Scalar aggregate selection; historical Re10k 5-camera cohort"
+    },
+    {
+      "source_id": "team_handoff/01_main/metrics.json",
+      "source_sha256": "991d32ce61d70fc425331415034a804fd13479e38fdfab437994fc50c1ad5510",
+      "public_file": "results/supplementary_team_trajectory.csv",
+      "transformation": "Scalar aggregate selection; historical Re10k 5-camera cohort"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Re10k-1/views/00135/before.png",
+      "source_sha256": "cab2b64eee25c1fa7909fde12264a7c9570b5d852dde3f3fcbf0b0fee6a569c4",
+      "public_file": "assets/examples/Re10k-1/before.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Re10k-1/views/00135/gs_left.png",
+      "source_sha256": "7c140cf6c52ae8c60b7373cf4d2b19c3b0376b1dacdae9fbde9cd4b112a444f0",
+      "public_file": "assets/examples/Re10k-1/gs_left.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Re10k-1/views/00135/da3_warp.png",
+      "source_sha256": "58cd81514b7093d5a7ff3c7973587caa2587a20b9fa63eb45c11d2ca0a161acf",
+      "public_file": "assets/examples/Re10k-1/da3_warp.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Re10k-1/views/00135/da3_gain.png",
+      "source_sha256": "828fa4e24477551b3dca084d4ab7cdf285f278df796a60c9b52562aa38b3eb47",
+      "public_file": "assets/examples/Re10k-1/da3_gain.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Re10k-1/views/00135/development_gt.png",
+      "source_sha256": "f7f87e3542d609cb27831777f39ff40d19963a402e1aeabfa3c59f039deda01e",
+      "public_file": "assets/examples/Re10k-1/development_gt.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Dl3dv-2/views/frame_00136/before.png",
+      "source_sha256": "76c20327a82a1d3ea1ce01fd4822e644ffd90583e4d6533f1ef4b3168c49ae7e",
+      "public_file": "assets/examples/Dl3dv-2/before.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Dl3dv-2/views/frame_00136/gs_left.png",
+      "source_sha256": "5f928068e215606014c97e244a6b3cf42dc52305e04bd08b267f8a097e66f690",
+      "public_file": "assets/examples/Dl3dv-2/gs_left.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Dl3dv-2/views/frame_00136/da3_warp.png",
+      "source_sha256": "2abd40b944d0a038eee9bea3ad2d4a432e16b0ddeddb896fc25b1bcba1e5e4f0",
+      "public_file": "assets/examples/Dl3dv-2/da3_warp.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Dl3dv-2/views/frame_00136/da3_gain.png",
+      "source_sha256": "a793539449f28720d4101aedf9fc02b4eb4cb6a633cd8366fee384e2cfd4c2b7",
+      "public_file": "assets/examples/Dl3dv-2/da3_gain.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Dl3dv-2/views/frame_00136/development_gt.png",
+      "source_sha256": "32c2eabd227d7384c05edbe511c9fca509ba5f9a9b0f93fb1995a307ff5e9b6b",
+      "public_file": "assets/examples/Dl3dv-2/development_gt.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Waymo-405841/views/000076/before.png",
+      "source_sha256": "106a072123f63fc62567f63d2def9e1e311a18454339a37174063bd5fbadc412",
+      "public_file": "assets/examples/Waymo-405841/before.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Waymo-405841/views/000076/gs_left.png",
+      "source_sha256": "2e85c5514ab4e503acc3169c25094bf1e9d3c15097defae5c879fccd05f88cab",
+      "public_file": "assets/examples/Waymo-405841/gs_left.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Waymo-405841/views/000076/da3_warp.png",
+      "source_sha256": "82c64b91c2fbf1c1ade83591286f0d4de3ac809eb0079a46b87714f6966f3440",
+      "public_file": "assets/examples/Waymo-405841/da3_warp.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Waymo-405841/views/000076/da3_gain.png",
+      "source_sha256": "2d9604cf3130c3b5acfc804c18a47f73e909cb17d56105e7771269219150f09b",
+      "public_file": "assets/examples/Waymo-405841/da3_gain.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_reference_diagnostic_20261121_v2/verified_artifacts/Waymo-405841/views/000076/development_gt.png",
+      "source_sha256": "bdb175ed282218dc7057ffe9e2cbb0d8b83142e49d96f29e932bac76ab606199",
+      "public_file": "assets/examples/Waymo-405841/development_gt.png",
+      "transformation": "Unmodified RGB PNG; middle of three preselected development views; display only, not final test"
+    },
+    {
+      "source_id": "run_backups/part3_main_controls_20261120/20261120_161817_290568_all_validate_r0_initial_v1_320452/artifacts/config.json",
+      "source_sha256": "34d6a44670705551f15d79a2846fe04dbfb326e5be2cb5264734d551f43bea34",
+      "public_file": "configs/part3_main.json",
+      "transformation": "Unchanged public algorithm configuration"
+    },
+    {
+      "source_id": "run_backups/part3_main_controls_20261120/20261120_161817_290568_all_validate_r0_initial_v1_320452/completion_records/environment_manifest.json",
+      "source_sha256": "952521a5faee21c6b14a70437d9b2afc2db85aaca2dd9dec6796d430724c71a6",
+      "public_file": "configs/part3_environment.json",
+      "transformation": "Keep package versions; remove private paths, executable and other users GPU process table"
+    },
+    {
+      "source_id": "hpc/part2_refinement_20261119/evaluate_stages.py",
+      "source_sha256": "590ddb11241da3d511f3d88e57232e43a8cb32457dae8172fd4dd10384e2d3bf",
+      "public_file": "scripts/evaluate_i3dgs_stages.py",
+      "transformation": "Unchanged evaluator with explicit config/model/weight path arguments"
+    },
+    {
+      "source_id": "results/verified_20261116/part1_main.csv",
+      "source_sha256": "d813049d16f32818fe3c7fb53d2aa3a4cdb86f03ae2d2d94666b8d89496fd32a",
+      "public_file": "results/part1_pose.csv",
+      "transformation": "Select relevant metric columns; convergence exports corrected Re10k only"
+    },
+    {
+      "source_id": "results/verified_20261116/part1_additional_scenes.csv",
+      "source_sha256": "99595769a03c3c0b639c6507462a9a82c8e4b9f720be530f44c2c458c87a9c30",
+      "public_file": "results/part1_pose.csv",
+      "transformation": "Select relevant metric columns; convergence exports corrected Re10k only"
+    },
+    {
+      "source_id": "results/verified_20261116/part1_convergence.csv",
+      "source_sha256": "798069478a6a76b2ea7d7d9e292b4e655b46c9277c4f25893bcff0454dc5fcee",
+      "public_file": "results/part1_re10k_convergence.csv",
+      "transformation": "Select relevant metric columns; convergence exports corrected Re10k only"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/00_Dl3dv-2_full_model/metrics.json",
+      "source_sha256": "22ad68fd593ff2b39709e0dd8b1e2a9ddedbb5f3aac47fc20db81b863a89a708",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/01_floor25_model/metrics.json",
+      "source_sha256": "23161344f863d4900ac4fc62b873f8ef115940cf40ee62c3d3bcb1184e972170",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/02_model_refine_000300/metrics.json",
+      "source_sha256": "0cea899e5b8d1605f4ed017ff682554b7dfdd416c265ad69e8e6039e8b935126",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/03_model_refine_001000/metrics.json",
+      "source_sha256": "034c5acb0d929f40294a46851ef0cd2c3666019e70f51121e15b5a21cdc0a8ff",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/04_floor0_model/metrics.json",
+      "source_sha256": "fddaf146a2afa439aba98b1cb79c2dd80f0a0077a4fcabdda5c81c1a72fa4703",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/05_model_refine_000300/metrics.json",
+      "source_sha256": "5e2d1f097022a7427d37f5df6dbedcf9b50f7a813325676714f9d4e21b6d9501",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_full_v1_eval/06_model_refine_001000/metrics.json",
+      "source_sha256": "6121985c3673c99e6c556cb16f9598c429b419c02d288f02fa43d445a90138d6",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/00_Dl3dv-2_sparse_model/metrics.json",
+      "source_sha256": "f14c91fc762140d590ec270b9273ad244c86684cc568e9370b644b1ef57ce308",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/01_floor25_model/metrics.json",
+      "source_sha256": "f0c056180d6ff5a6b47bd4fb8696d3bc89faf22a353bf5da06eff3fc437aef67",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/02_model_refine_000300/metrics.json",
+      "source_sha256": "8779b25b7cc96e88c2b7c873dd5d37656c9a529f06ca36556bee17590e760f6e",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/03_model_refine_001000/metrics.json",
+      "source_sha256": "e05137e789a98e11f4e94a31ce6511cbcc56fddc0276b3e9ba58d92d9de3ff43",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/04_floor0_model/metrics.json",
+      "source_sha256": "93a3117d0cfe2003cc6c6fef46b76b32718df7d3dc816f1285d195154685617e",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/05_model_refine_000300/metrics.json",
+      "source_sha256": "b9858659a8202b6edbc6348f941702cf8335dbbc757210d6e0fc9f7e9d734e86",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Dl3dv_sparse_v1_eval/06_model_refine_001000/metrics.json",
+      "source_sha256": "949efce24f3d60f6e22b3c571fe58169d5e9779c1f87f4b45db834a877432c6a",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/00_Re10k-1_full_model/metrics.json",
+      "source_sha256": "e130e34171e0c005cd8270078059d3de2369c4f17b1dd1b21662865aa7744819",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/01_floor25_model/metrics.json",
+      "source_sha256": "33076daa9782f80771de66b60766b87e2dc2bafdd06fcc8a9fc83d3a823b311b",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/02_model_refine_000300/metrics.json",
+      "source_sha256": "641c28681ba9049dabb25e0a8bf99f27f4628231fcfbe2c2b4f73492aebfdc75",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/03_model_refine_001000/metrics.json",
+      "source_sha256": "0b7a2d0d8e5c55a859e396aaddf0a469012d7ee492e280ddedc89709ce802fd2",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/04_floor0_model/metrics.json",
+      "source_sha256": "b0504a88392a7ed6a7bcd3e045cd35ebad50b495edd3045e2d5cbab27754b054",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/05_model_refine_000300/metrics.json",
+      "source_sha256": "0efa102e37d191c69b573cc8ecdee94851217f53d7c924ef9046f4e729e690ed",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_full_v1_eval/06_model_refine_001000/metrics.json",
+      "source_sha256": "8b052cefe4d05d129fe9aac86378f1b69ceac929cc7ac934c9448d8f5537b453",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/00_Re10k-1_sparse_model/metrics.json",
+      "source_sha256": "7476166b8d0e424c82e30beba430cfadfc3533ced1be5e9eae5b39c1060794ff",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/01_floor25_model/metrics.json",
+      "source_sha256": "c82f3ca1fe241ca7e59fe3fe2413202fba6955369548020dfd9ece2fa71a06d8",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/02_model_refine_000300/metrics.json",
+      "source_sha256": "c96ba4e9357e1ccabc429ac1ae74fb63e4035db302834fe322413f5045d17323",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/03_model_refine_001000/metrics.json",
+      "source_sha256": "b1299d3509fd4085e664f64a3bc4406a52a567deb67733612f2b0d654508ec12",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/04_floor0_model/metrics.json",
+      "source_sha256": "249f6bf43192a03cab161438b45f05e06f9e23461cfad7587f43c86acc174a3e",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/05_model_refine_000300/metrics.json",
+      "source_sha256": "382a6c110f3c60c1260665f5ca9c5365eed8a09b7e3df5d22cab5b778b1b90d6",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_eval_v1/06_model_refine_001000/metrics.json",
+      "source_sha256": "05752743c81e6b727dc08aee819780341bde04487f0ddb1dfa2f403a848c6da3",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_matched_v1_eval/00_Re10k-1_sparse_model/metrics.json",
+      "source_sha256": "614ef3572591e319c5201f1cc455b433f968cf14d42b69e4fa1b0c288a412f94",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_matched_v1_eval/01_floor25_model/metrics.json",
+      "source_sha256": "61b45ca0db51eb914f631b9e87f0b8ceb4229dcfa832f37c8ac1bcb262f79386",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_matched_v1_eval/02_model_refine_000060/metrics.json",
+      "source_sha256": "3f785e05ccfbad0bdb67ca83d299cd5e2cede25f52a885bea7d5a956be135cf6",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_matched_v1_eval/03_model_refine_000360/metrics.json",
+      "source_sha256": "22b9c4c77cb5b2b89442c8cc702701ba0b25c8122c3b30b986894aead2a3b2b0",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "run_backups/part2_refinement_20261119/Re10k_sparse_matched_v1_eval/04_model_refine_001060/metrics.json",
+      "source_sha256": "66c1af66db1e8adacf9f405fdd66948fceefa0d1ba59627f8ad40110bac17bb5",
+      "public_file": "results/part2_refinement_audit.csv",
+      "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    }
+  ],
+  "note": "Source IDs are archive-relative labels, not deployable filesystem paths. Original source digests identify private retained evidence; public adapted files have different hashes."
+}

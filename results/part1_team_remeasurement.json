@@ -1,0 +1,21 @@
+{
+  "source": "Team-confirmed aggregate supplied by project owner; raw remeasurement packet not included in this release",
+  "final_groups": 18,
+  "final_pairs": 585,
+  "stages": [
+    1000,
+    3000,
+    7000,
+    15000,
+    30000
+  ],
+  "stage_groups": 90,
+  "stage_pairs": 2925,
+  "PSNR_max_mean_difference": 3.81e-06,
+  "SSIM_max_mean_difference": 1.19e-07,
+  "LPIPS_monotonic_groups": 17,
+  "LPIPS_best_at_30k_groups": 18,
+  "non_monotonic": "Dl3dv-2 COLMAP: 3k 0.157106 -> 7k 0.165096 -> 30k 0.094206",
+  "early_curve_change": "Waymo VGGT/Omega 1k->3k LPIPS now decreases; 1k best initializer changes to COLMAP",
+  "raw_stage_values_included": false
+}
