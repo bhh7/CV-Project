@@ -492,6 +492,48 @@
       "source_sha256": "66c1af66db1e8adacf9f405fdd66948fceefa0d1ba59627f8ad40110bac17bb5",
       "public_file": "results/part2_refinement_audit.csv",
       "transformation": "Select aggregate image/pose metrics; preserve experiment and stage identity"
+    },
+    {
+      "source_id": "Dl3dv-2_warp.tar/Dl3dv-2/warp/evaluation/generated1/metrics.json",
+      "source_sha256": "9afa502861a308c699de35752e052fb729f33005258c8694b0f17bf516660647",
+      "public_file": "results/part3_feedback.csv",
+      "transformation": "Round-one held-out means with mask fraction from the four generation observations. Per-frame metrics in part3_feedback_per_image.csv."
+    },
+    {
+      "source_id": "Dl3dv-2_gain.tar/Dl3dv-2/gain/evaluation/generated1/metrics.json",
+      "source_sha256": "f7f7c9d899960065dc260cbcb75402a0efb53583ab28441aea0ae14844f85d80",
+      "public_file": "results/part3_feedback.csv",
+      "transformation": "Round-one held-out means with mask fraction from the four generation observations. Per-frame metrics in part3_feedback_per_image.csv."
+    },
+    {
+      "source_id": "backup.tar/Dl3dv-2/warp_gain_mask/evaluation/generated1/metrics.json",
+      "source_sha256": "7333b4abd12c257d4be5b5b9cc08cd91e34a60b05469ee041bb4d90f02d1e5dd",
+      "public_file": "results/part3_feedback.csv",
+      "transformation": "Round-one held-out means with mask fraction from the four generation observations. Per-frame metrics in part3_feedback_per_image.csv."
+    },
+    {
+      "source_id": "Waymo-405841_warp.tar/Waymo-405841/warp/evaluation/generated1/metrics.json",
+      "source_sha256": "4894d0c5f9cb442cbb46bfe8bbbf22d384f9e7708acfa1434afefbaa3f22eecd",
+      "public_file": "results/part3_feedback.csv",
+      "transformation": "Round-one held-out means with mask fraction from the four generation observations. Per-frame metrics in part3_feedback_per_image.csv."
+    },
+    {
+      "source_id": "Waymo-405841_gain.tar/Waymo-405841/gain/evaluation/generated1/metrics.json",
+      "source_sha256": "c86c92b2e55e07942ec72175085602c06f642675fdf72d129e4071d8a9ed877a",
+      "public_file": "results/part3_feedback.csv",
+      "transformation": "Round-one held-out means with mask fraction from the four generation observations. Per-frame metrics in part3_feedback_per_image.csv."
+    },
+    {
+      "source_id": "hpc/part3_feedback_20261121/feedback.py",
+      "source_sha256": "5a0c9588596cd53bbdedd13dc0ca8ef582109c60b5051235f81542034f19b0a8",
+      "public_file": "scripts/feedback.py",
+      "transformation": "Use public scripts and repository-relative experiment directories."
+    },
+    {
+      "source_id": "hpc/part3_matched_mask/matched.py",
+      "source_sha256": "5ccfaefa888b87b97dbf546e9cf8c1e23ea078e0ecac3dd1ee4211468836446c",
+      "public_file": "scripts/matched.py",
+      "transformation": "Use public scripts and repository-relative experiment directories."
     }
   ],
   "note": "Source IDs are archive-relative labels, not deployable filesystem paths. Original source digests identify private retained evidence; public adapted files have different hashes."

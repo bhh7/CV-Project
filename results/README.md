@@ -19,6 +19,8 @@
 | [supplementary_team_trajectory.csv](supplementary_team_trajectory.csv) | 组员三轮历史轨迹 | Re10k 旧 5-camera，不能混进当前主表 |
 | [supplementary_planning.csv](supplementary_planning.csv) | 第三轮 fixed vs active | 相同 pseudo 数量，单 seed |
 | [supplementary_planning_deltas.json](supplementary_planning_deltas.json) | active − fixed 等比较 | historical alpha 比较仅描述性 |
+| [part3_feedback.csv](part3_feedback.csv) · [逐图](part3_feedback_per_image.csv) | 两场景 5 组新增训练，167 次测试图评测 | 第一轮、seed 0，与主表第一轮配对 |
+| [part3_matched_mask.json](part3_matched_mask.json) | DL3DV 同掩码配对差值与逐图胜出数 | 39 张测试图 |
 | [provenance.json](provenance.json) | 原证据来源与 SHA256 | 标识保留备份，不暴露私人部署路径 |
 | [release_checksums.json](release_checksums.json) | 本次发布的文件 hash | 不包含自身；用于检查交付完整性 |
 

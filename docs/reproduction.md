@@ -78,3 +78,16 @@ Windows PowerShell 可先执行 `$env:PYTHONPATH="src"`，再执行同样的 Pyt
 本包没有包含所有第三方修补源、完整 Part 2 原始队列与全部 upstream lockfile。i3dgs 早期 dtype/bootstrap 索引兼容修复在原环境中使用过；公开的 refinement launcher 不能替代完整修补后的原始 repo。重新从上游安装需核对这些修复和输出一致性。完整恢复应使用原备份而不是假设本精选包等价。
 
 18 组 Part 1 重新计算后的完整五阶段逐图文件尚未纳入本公开包；这里只有成员确认的最终数值和收敛统计。没有为补齐表格而插值、猜测或重新绘制这些缺失阶段。
+
+## 第一轮参考图回灌与同掩码对照
+
+先恢复主实验第一轮产物与两个场景的 DA3 深度缓存。两个 GPU 入口均从仓库根目录运行，依赖上文所列的训练环境。将历史绑定与当前恢复文件核对，对路径适配后的源文件重新记录实际 SHA256。运行目录为 `experiments/part3_feedback_20261121` 和 `experiments/part3_matched_mask_20261121`，绑定文件分别命名为 `binding.json` 和 `inputs.json`。[原始回灌绑定](../configs/feedback_historical_binding.json) · [原始同掩码输入](../configs/matched_historical_inputs.json)
+
+```bash
+python scripts/feedback.py
+for phase in prepare train evaluate compare; do
+  python scripts/matched.py "$phase" || break
+done
+```
+
+同掩码对照依赖前一步保存的 DL3DV 颜色、掩码和场景配置。历史哈希标识原始运行数据，路径适配后的新运行应记录自己的来源绑定。
