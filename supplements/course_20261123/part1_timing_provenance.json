@@ -1,0 +1,19 @@
+{
+  "scope": "Observed historical logs, not a controlled runtime benchmark or corrected image-metric export",
+  "sources": [
+    {
+      "source_id": "docs/part1_metrics_30k_completed.csv",
+      "sha256": "6ec8687023d2a750625b6c423773178f3bfca30f313f21d76881df27d1287014"
+    },
+    {
+      "source_id": "docs/results/optional_official_v1/final_metrics.csv",
+      "sha256": "34f44a2b0627f3fbc4a643e9eb7ee6ce837016c85d841018d9eeebddfc7d1c15"
+    },
+    {
+      "source_id": "outputs/part1_re10k279_dense_20261115_handoff/tables/runtime_and_quality.csv",
+      "sha256": "5b0096a2a70ba0d5744b96d4df26f2ba0f7b54b806ac2e2e807d1b732565d798"
+    }
+  ],
+  "join_check": "21 scene/method pairs; source PSNR and SSIM agree with repository final table within 1e-4; no LPIPS copied",
+  "timing_caveat": "Initialization scopes differ. Some runs include failed-attempt or evaluation recovery fields. Shared GPU load, queueing and backup are not normalized. Part2 runtime remains to be supplied."
+}

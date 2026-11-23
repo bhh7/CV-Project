@@ -1,0 +1,72 @@
+{
+  "repository": "bhh7/CV-Project",
+  "reviewed_commit": "0be6ff3fd885652b2d18a4d57e458b381d3be0b9",
+  "date": "2026-11-23",
+  "change_policy": "Only added paths; no edits/deletes to existing files or any README",
+  "private_at_review": true,
+  "cpu_integrity_check": "passed",
+  "geometry_tests_passed": 4,
+  "video_frame_counts": [
+    39,
+    35,
+    25
+  ],
+  "course_requirement_pdf_sha256": "1d65aef45d6f1c95aab412e092f66baccac8f4f4e02b93048d6f84f32c3bc56a",
+  "files": [
+    {
+      "path": "assets/videos/historical_20261118/Dl3dv-2_heldout_comparison.mp4",
+      "bytes": 2796198,
+      "sha256": "3d1db6883ccbfe7297b11f372ddf291d98605847b1de7db35e32809f398968fe"
+    },
+    {
+      "path": "assets/videos/historical_20261118/manifest.json",
+      "bytes": 660,
+      "sha256": "98d676c9595e499d5939b17aad803fd056827327b55f1d72fe37a8db408c1088"
+    },
+    {
+      "path": "assets/videos/historical_20261118/Re10k-1_heldout_comparison.mp4",
+      "bytes": 1740568,
+      "sha256": "f3282d156434dc3a8fd22c260d3bb8afc40a734da926bd34bdde5de2eea03695"
+    },
+    {
+      "path": "assets/videos/historical_20261118/videos.zip",
+      "bytes": 5520125,
+      "sha256": "9bf8a9ed1c3cb35cc77750e48b387b0c948292b62e4199e474a6f5215d001971"
+    },
+    {
+      "path": "assets/videos/historical_20261118/Waymo-405841_heldout_comparison.mp4",
+      "bytes": 1083506,
+      "sha256": "19422fc92add29283a1bfaf35aba2691fd1652af9fe6e322f9a5f897362a56f1"
+    },
+    {
+      "path": "docs/course_reading_checklist_20261123.md",
+      "bytes": 2293,
+      "sha256": "4c52899d082853a38b22cf224489d7e85ef1d02de003dd8c88834180c3060ac1"
+    },
+    {
+      "path": "docs/course_submission_audit_20261123.md",
+      "bytes": 4538,
+      "sha256": "70021b171c391f265d92d50baf3e5cfb831acac4c8d3bb86ecfb3ea7703e441a"
+    },
+    {
+      "path": "requirements-gpu-observed-supplement.txt",
+      "bytes": 748,
+      "sha256": "08002ddd962106ff483046bd05b24550ff97d779fc373b3a04e1eaaf02a362eb"
+    },
+    {
+      "path": "supplements/course_20261123/course_reading_list.txt",
+      "bytes": 6242,
+      "sha256": "7cfdf57dd8cb285bd6194df1c71f179eee3da0dccba69b35779ce7beacb1f13b"
+    },
+    {
+      "path": "supplements/course_20261123/part1_historical_timing.csv",
+      "bytes": 5579,
+      "sha256": "1615769282dc3f23b4d93b3503b6b190911b4c0237cd6e1b51674b2975fb3e14"
+    },
+    {
+      "path": "supplements/course_20261123/part1_timing_provenance.json",
+      "bytes": 1006,
+      "sha256": "ccc401b60c4c5de1f595b28e2b3e6088e7ff541154ce7781eee9e18aac037b05"
+    }
+  ]
+}

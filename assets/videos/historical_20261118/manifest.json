@@ -1,0 +1,23 @@
+[
+  {
+    "scene": "Dl3dv-2",
+    "file": "Dl3dv-2_heldout_comparison.mp4",
+    "frames": 39,
+    "fps": 4,
+    "type": "Saved held-out camera sequence comparison, not a new continuous trajectory render."
+  },
+  {
+    "scene": "Re10k-1",
+    "file": "Re10k-1_heldout_comparison.mp4",
+    "frames": 35,
+    "fps": 4,
+    "type": "Saved held-out camera sequence comparison, not a new continuous trajectory render."
+  },
+  {
+    "scene": "Waymo-405841",
+    "file": "Waymo-405841_heldout_comparison.mp4",
+    "frames": 25,
+    "fps": 4,
+    "type": "Saved held-out camera sequence comparison, not a new continuous trajectory render."
+  }
+]
