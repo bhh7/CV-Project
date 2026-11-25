@@ -1,0 +1,11 @@
+{
+  "hypothesis": "A frozen training-RGB focal prior may reduce self-calibration variability; test as a hypothesis, not an established cause",
+  "primary_contrast": "locked vs init_only with same shared median DA3 prior; legacy default-bootstrap uniform runs secondary",
+  "RGB_access": "Only the same ten uniform reconstruction RGBs; no additional244-image selection screen",
+  "prior_policy": "CPU float32 DA3 inference on five fixed adjacent pairs of the same ten uniform RGBs; median((fx+fy)/2) across ten frames scaled back to256 pixels; frozen before new training/evaluation",
+  "training": "Fresh RGB reconstruction, seeds0/1/2, floor0, min_displacement.005, mapping30 native iterations, +300/+1000 real-only updates; default deterministic_poses=False",
+  "reference_use": "Author reference cameras are evaluation-only; never used to set focal or tune policies",
+  "decision": "Retain all seeds and report failures and mismatched mapping budgets; do not choose a best seed or tune using the35 targets",
+  "legacy_seed0_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_170822_637386_part2_quality_evaluate_quality_v1_1ed881",
+  "legacy_seed12_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_185653_834823_part2_multiseed_validate_2_v1_3ab3e6"
+}

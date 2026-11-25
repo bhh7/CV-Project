@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "optimizer_records": [
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/init_only/uniform/model",
+      "additional_steps": 0,
+      "active_gaussians": 43106,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30540309,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "b467d5e5c70c84cc60bab9090947f9bf1737ef99493dc6acfb7c6d0c5a5522fd",
+        "hierarchy.ply": "7d6e241feacc6289a65878d1cac13408aaec6a372077e9d854b270641fc1b6fb"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/init_only/uniform/model/refine_000300",
+      "additional_steps": 300,
+      "active_gaussians": 43106,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30540309,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "8fbb3811839b7585a38b8e050ad35d34c0cb5186329d9964c6bc7c5eaf4a4abf",
+        "hierarchy.ply": "a8dcb6070c8e9f00fca36cf6347745db7605812e4196953ec44aea810e216cc5"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/init_only/uniform/model/refine_001000",
+      "additional_steps": 1000,
+      "active_gaussians": 43106,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30540373,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "822e47eb647cba5694866400a3a6ebfa7f9c9bf1a0ffc859ead33a9cc4131924",
+        "hierarchy.ply": "2c345b0af88123bba3aef655ab7a0bd7dfa6002385a2efe9ed32751a5ac82979"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/locked/uniform/model",
+      "additional_steps": 0,
+      "active_gaussians": 43512,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30827733,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "1517ac73c67575f2d949937520605014a58050bc2bd3f1a2e8a7ed23b52a0f7a",
+        "hierarchy.ply": "f09db234be5cfe3d5fe4bf15cfe13e233dbe22c9c9cf1a1233ba2fbd709d7781"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/locked/uniform/model/refine_000300",
+      "additional_steps": 300,
+      "active_gaussians": 43512,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30827733,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "804228ce9517eaa0fc1ecbebb0dd329a2300bc03c4d0b035d2006cc0f9db9707",
+        "hierarchy.ply": "7a93ed94b0dae414e610cd0b7976c31b1fa068ec532936f62f90a0c9f8af0a57"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/data/disk2/home/qliu608/cv_final/experiments/part2_focal_stability_20261125_v1/seed0/locked/uniform/model/refine_001000",
+      "additional_steps": 1000,
+      "active_gaussians": 43512,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30827797,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "55c58ba164dc52925c6b2329fc974981fc9666f0100f5e30644df5611e2938e0",
+        "hierarchy.ply": "564e21204b9ad10696f4ee17d54507b73123a2637a3e05348bcaf6540a397614"
+      }
+    }
+  ],
+  "counts": {
+    "init_only": {
+      "mapping": {
+        "mapping_calls": 3,
+        "mapping_requested_iterations": 90,
+        "optimization_step_calls": 90,
+        "gaussian_optimizer_step_successes": 90
+      },
+      "real_only": {
+        "mapping_calls": 0,
+        "mapping_requested_iterations": 0,
+        "optimization_step_calls": 1000,
+        "gaussian_optimizer_step_successes": 1000
+      }
+    },
+    "locked": {
+      "mapping": {
+        "mapping_calls": 3,
+        "mapping_requested_iterations": 90,
+        "optimization_step_calls": 90,
+        "gaussian_optimizer_step_successes": 90
+      },
+      "real_only": {
+        "mapping_calls": 0,
+        "mapping_requested_iterations": 0,
+        "optimization_step_calls": 1000,
+        "gaussian_optimizer_step_successes": 1000
+      }
+    }
+  },
+  "registration": {
+    "init_only": {
+      "names": [
+        "00001.png",
+        "00031.png",
+        "00061.png",
+        "00091.png",
+        "00121.png",
+        "00151.png",
+        "00181.png",
+        "00211.png",
+        "00241.png",
+        "00271.png"
+      ],
+      "count": 10,
+      "focal_px": [
+        212.43043518066406,
+        212.43043518066406,
+        212.43043518066406
+      ]
+    },
+    "locked": {
+      "names": [
+        "00001.png",
+        "00031.png",
+        "00061.png",
+        "00091.png",
+        "00121.png",
+        "00151.png",
+        "00181.png",
+        "00211.png",
+        "00241.png",
+        "00271.png"
+      ],
+      "count": 10,
+      "focal_px": [
+        225.86068725585938,
+        225.86068725585938,
+        225.86068725585938
+      ]
+    }
+  },
+  "mapping_budget_matched_between_new_arms": true,
+  "native_deterministic_poses": false,
+  "focal_prior_sha256": "040c2aa4b60050f388f01a5365d5914f97bc19449757403edda3510afb00770b"
+}

@@ -1,0 +1,170 @@
+{
+  "python": "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/bin/python",
+  "repo": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs",
+  "megaloc_source": "/var/tmp/rliu595/i3dgs/sources/MegaLoc-5fe0dd697c4a70ba3e23607f6716ab3c606b16db",
+  "da3_model_dir": "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125/models/DA3-BASE",
+  "historical_models": [
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor25/model",
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor0/model",
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor0/model/refine_001000"
+  ],
+  "working_dir": "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125",
+  "da3_sha256": {
+    "config.json": "5e34115ebc17bd2d8d43033c5f72e9446ac8833fd61d3fa160b7e67e0bb5b7b5",
+    "model.safetensors": "e01067dc1659613083d9145a9a2547ccdbe6ccbbf83c4fe7b3e8a4e2bdae78b5"
+  },
+  "historical_evaluation": "part2_quality_20261125_v2/evaluation/historical",
+  "readonly_asset_sha256": {
+    "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125/models/depth_anything_v2_vits.pth": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378"
+  },
+  "native_min_displacement_ratio": 0.005,
+  "threshold_rationale": "Both new branches use 0.5% of image diagonal (1.81px at256) with no25px floor. Training-only quality candidates have >=3.79px ORB median displacement; keep native gate below candidate parallax so it does not discard nearby selected frames. Historical mandatory-stride baselines remain unchanged.",
+  "cuda_memory_fraction": 0.18,
+  "minimum_free_gpu_mib": 13000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_seeds": [
+    1,
+    2
+  ],
+  "selection_sha256": "430265b9000309c5f11d160b65f3081616d4327842a84138c599759d27212311",
+  "protocol_sha256": "4f6a1b0a87dba11adba788e445e654d553309553524e81ae2a8c39c3904db5ce",
+  "frozen_backend": [
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/train.py",
+      "sha256": "5b33e3899d2276ee40ce950a86d4d22fcd64100058b4c1ddeb75a6477ad2fc3a"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/args.py",
+      "sha256": "50904656cb7a1f5a9190e5a3c1c0efceaf429612d8c558b75f0274169d8ae895"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/scene_model.py",
+      "sha256": "cb4449689c08fdf41ed602cdb18c40976f054e58ea19cca320b1ad5dae40052a"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/scene_model_trainer.py",
+      "sha256": "3e7aa7e9de1a14999ca0b44d942069d21ccdb06c47026f9bb64211ea875f3efb"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/keyframe.py",
+      "sha256": "9094edbda1435f99950da4e5f0ef76554b45b664656c139a26850436d1081c94"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/poses/pose_initializer.py",
+      "sha256": "a953c4a8bb5ea8b1580554ca2b0a447eb49eedcdb00e3bf0083f485bc34d87b0"
+    }
+  ],
+  "seed0_reference_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_170822_637386_part2_quality_evaluate_quality_v1_1ed881",
+  "comparison": {
+    "hypothesis": "A frozen training-RGB focal prior may reduce self-calibration variability; test as a hypothesis, not an established cause",
+    "primary_contrast": "locked vs init_only with same shared median DA3 prior; legacy default-bootstrap uniform runs secondary",
+    "RGB_access": "Only the same ten uniform reconstruction RGBs; no additional244-image selection screen",
+    "prior_policy": "CPU float32 DA3 inference on five fixed adjacent pairs of the same ten uniform RGBs; median((fx+fy)/2) across ten frames scaled back to256 pixels; frozen before new training/evaluation",
+    "training": "Fresh RGB reconstruction, seeds0/1/2, floor0, min_displacement.005, mapping30 native iterations, +300/+1000 real-only updates; default deterministic_poses=False",
+    "reference_use": "Author reference cameras are evaluation-only; never used to set focal or tune policies",
+    "decision": "Retain all seeds and report failures and mismatched mapping budgets; do not choose a best seed or tune using the35 targets",
+    "legacy_seed0_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_170822_637386_part2_quality_evaluate_quality_v1_1ed881",
+    "legacy_seed12_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_185653_834823_part2_multiseed_validate_2_v1_3ab3e6"
+  },
+  "focal_dependency_sha256": {
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/registry.py": "fefb3b12c7d91acdf2ad478cf4809d23312fcb1b741062d977a0e85a6b16a57d",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/specs.py": "d1835f7e15db46d50d6cb27ecedbd8a358ad06d12fc6588fd271fd0fdbcd2df0",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/api.py": "042ae8f6bfd1e5610100a585ebb00f8cbc3320f9aa9e03a07530fd4deda8d2d8",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/cfg.py": "655a018ab35ad715454fdbca047354591287b6b86c10c91b8c0a920df0153014",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/cli.py": "4ff3c2a9305eb9ff18132b139daa1cc2ea421f94e9e3c245cd1b1173437ed799",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/gradio_app.py": "3e71f4775a6a904259a8d60d4810b31630d944faa8405de89cc9d93b7053f8f8",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/css_and_html.py": "50da0c868d84df65857672f98275db38db815a2531cc0fd430f01226d7096251",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/model_inference.py": "f0873fddfd3f946ceb587ef18b8734d1a81cf8737de888b73c36635c65cb9295",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/visualization.py": "a4c3a1b8dac78a25c5b3229d0a17ea6f68c15e2646647a34191a3bd7d7c94efe",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/file_handlers.py": "1ccc7d93ce237bc5b69755a115afb240f9558efedbc6323622307d3f0ce3f99d",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/__init__.py": "9566773f49b2ac25c6993a55c5b06907d5e313e2befc520e036d07c6cdc74a07",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/utils.py": "c3dc496a7eb07c5b288adbaf94d16a36a5e1ed5cfbd5818bec8910b60cff877d",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/ui_components.py": "fa499c81c48b4bad07d2ae638cee02e638bdab42a7bf9e766e6259fa5034e997",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/app/modules/event_handlers.py": "8abe691f2dbb87377f98bd866c3f752329edbb595e0dcd5239bab62c87ce08ef",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/pose_align.py": "3e58caa51c499b13650f24049f68b7f659e0f1ce07b9bec24df1c23aaf920428",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/model_loading.py": "a51083012a5fe2dc8d1cebfe574a62b1a57383912af27ccaa5765a9aba7c0485",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/registry.py": "30f64f69e384560ab998dd7919aa0d41b20df3c6240993ceb09bf6d947703bd2",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/parallel_utils.py": "e691c31ab459e31e5e98231d67ef519199576b9425efd07273b7e137592514b6",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/sh_helpers.py": "6f52781fd2552b482e86f8f482a1852d6b1b306ecad3ad6970978bb3fa3f8040",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/camera_trj_helpers.py": "ef705271d770b2d80dd715ebb9d9580b396b2ab0b3931e9890a096d8553e09be",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/read_write_model.py": "8e13ada3271a7ee559bb66eda4e275c4714ad0612b21d0dfa650edcc860aef85",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/geometry.py": "3d67391f2eeed57ee5d07387947dea7a5d99fc0ce0a63c6890485183c851c29b",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/constants.py": "d68f2819115cfe4062d60fe52922eff5d6ec7e0dc68fec12031acf57c7e9bd30",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/layout_helpers.py": "63c5e9da249ee8aafa41e969657ef449728120afff287b26e917f35f01824b99",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/visualize.py": "8e853a56ba0f00501361425a6fd32dded11563f80cfbec115827eb2f64ae4fd0",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/memory.py": "070814acb0a89b333211e5c9fef6583564465940d102cfec6ac232417f8f12ac",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/gsply_helpers.py": "1c29955aee34b74fbdc505693008b74ed44a20696b4bda5c4dedbd2db9b1a0d4",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/logger.py": "03ea0032564443ae6df63aa88ab9e4e63b5933ed10463acee607d0bea5836910",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/alignment.py": "7a18fe1c050e42970c7e243adb073ca695e24d197f671d74d16655760a827a88",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/api_helpers.py": "1c792f4f74ec886475386e23532180b274f72c77fc63cd1910348341358fe83c",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/pca_utils.py": "c0792e83cd0bd3f650bf48fdf6b813f30b9ceae3c66688d0237f513d6ebf08a2",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/ray_utils.py": "d27adc973a03dec912d39f7b7bfa0328c3fd8eabe9f07a43b1bf04ed326f8563",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/io/input_processor.py": "cdebb6021f5f1001d3aa56261c224a80b9d8431efedfb040537c58a5509410c1",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/io/output_processor.py": "4c877deb4550736907162ae397c11a4b726a49fcbb2ab2c901e536814033469e",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/glb.py": "db8c734e4172be04e07917d85ef42a6bd6e2593ef9e2142032da99aa0ec461b8",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/npz.py": "de87d007f84f45716c5d76cf5c791a956e84749569bfdc773a0885419492dcb1",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/__init__.py": "1a298572e7dd217ba959be24a62f631bfc4fd420b7218e5ea2a75024806e617a",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/utils.py": "fdca3a5aa4132bcd644a3c3b332fa0189c83e8505ad4efa631fa946f5e028caa",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/feat_vis.py": "ee862f209765878e12518c8b9fde9f85eaff2a49edd202fa60f27003b3e5dd11",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/gs.py": "4c34093f973812446777aa5c4b5fb6a7bbdb0363546328a6e2ec17ce90e0f604",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/depth_vis.py": "c3cd5e42679591085792116144c54228dfd17207bc7864a40a3bdd7b1f8f6195",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/utils/export/colmap.py": "8745653a85801cd964883842b3c883587701ea70b8f9c91578b8e23c6c648bc8",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/services/gallery.py": "93d4b4986df34789fdf104042baf8e8ae4930d828066124e769bf6657522e9fe",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/services/inference_service.py": "dcb4ead700967ec9ed46afa1a826db0c67644efda0f620d1f33b6c4914e0c890",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/services/__init__.py": "89097afd92ee36b4b2c656d3452c5cb37b349ea38578a6e996bfb2b298b57fe9",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/services/backend.py": "b78d34610bddf66df4bd5139d7fd7088daed03259af1f1b7220933623f37239f",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/services/input_handlers.py": "29b19244f9d61eb481ca7b437af53702475cfa5e57977ddb9ae9e817c75cab8a",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/reference_view_selector.py": "5e1238298a0053e76eab1f2cfd207ae8b0f30fb441c24c915320efed349301e3",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/cam_dec.py": "f7bc81d846b786e314c03eaaf809126505fa0c82eb5177b95eadbfad5beefd63",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/__init__.py": "e6fd99e59aec06a5f8a19255d11e7ecd9fa6482bdacad0e3e1a8fe2991cd64b6",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/cam_enc.py": "3831baa5d661d9693222d209f5908279a350c7711d03c0daf50f7d1aac9b59a2",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/da3.py": "c7d5f88962e05c021cf7dab505840c8892e5e9d6880fb2901d20f4120ca173b3",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/gsdpt.py": "723dbfac19aa41a1272de0435c97d8048e06a8885676d050bb54306b9e39b4ee",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dualdpt.py": "d9ab43051a24c575fffb2cf8557adc6245cb2690f910882ae4575c68dd76149a",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/gs_adapter.py": "2b2b4924c6b1ebd1faed5462aede053fa977ee970d05963575f540e43b91c420",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dpt.py": "d4f70e867cb31fd26e807746b63fe21517e5385464acee0096a3021ec928576c",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/vision_transformer.py": "beac95f30a33bc8d3e2ea3a8b832b02339ab20864736cb88f23320dccbf67c45",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/dinov2.py": "5d8e603113731365b3f46a3df4d159ad58f8723ec011440bf1961a4cbe101ca2",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/swiglu_ffn.py": "f0e0bab6e9e835b81c53bd69616af43d254a91af4b119923160b7df1602b1562",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/rope.py": "dcd09808cf03ceae7abfdcbe6805ee36990412b5308b09a86c4b51a040cff38b",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/__init__.py": "321a97ffc00375d6d48569cbc851a38e7d2dc8bbdbfcffbee722c6c27783acda",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/mlp.py": "4f17c26120d04e4e4368b07a2396a977044b00d1dcbf1bbd1a9d3447be1aa6cf",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/drop_path.py": "80b5cc50297f3049d313c5659c1244901407bdac80cf424c5d7ed64ae79cd141",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/patch_embed.py": "72f14d7b3daf3f545ba93c085b0a90f3b63efcf1a14f8d694dc77763c0607528",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/block.py": "88924cf5cd9fb18b17a8329e4c9910528205c302d8be40be29ad74e97ae7a3b8",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/attention.py": "d9db2bd66c612df689ec19aa2b60138c4185e38c8cfaaef48fc17f39a5b17c81",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/dinov2/layers/layer_scale.py": "23aba2710d7d425b5abd50c006edef9c9224360d6499171b6c1ec18ef73c0b00",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/utils/head_utils.py": "efed71ecd3b742d5969d1a938bbf34c9923d202dfd5232f204641c4674f0bd6b",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/utils/transform.py": "98d5c499f40e6e3e63cdaf0e269b8eeeb998ed125bcd63da41e2dec9ad32b8b9",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/utils/block.py": "b0ec438942816169a5215a3678b4bff72b3783472e35942337b4a1142555c57b",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/utils/attention.py": "8e8a3dd3aca75ce403bc1a2f7a0b2086cc516b221fcc394b888ebc5ddc9a8a33",
+    "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/lib/python3.12/site-packages/depth_anything_3/model/utils/gs_renderer.py": "8311e4b6cba4c2616b33e6d83bb89c6e77d2345baab776d582b598cf84f821ec",
+    "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/poses/depth_anything3.py": "c8e176a66389007a55f49d8f1c2a3c94aefd7c379dcc137f384ef2f5351d7f86",
+    "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/poses/ba_problem.py": "ea160cb53a9a91969f7300b563b55d8a419d18acda139b2d80a462bb876f6bc5",
+    "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/poses/mini_ba.py": "4b08e87f0a869f61af076ad1d2cfff7646fa0a3d5fbcf8c0cfbe325abd656c67"
+  },
+  "policies": [
+    "init_only",
+    "locked"
+  ],
+  "resource_revision": {
+    "cancelled_attempt": {
+      "status": "cancelled_before_gpu",
+      "retired": true,
+      "pid": 399673,
+      "training_interrupted": false,
+      "reason": "Lower allocator .20 to .18 and free-memory guard14000 to13000, retaining about4GiB allocator headroom; all scientific parameters unchanged",
+      "no_children_or_GPU_context": true
+    },
+    "backup": "C:\\pythonfiles\\cv\\final_backups\\20261125_214652_299787_focal_stability_resource_only_guard_adjustment_before_start_da6349",
+    "cancelled_artifact_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_214105_052653_part2_focal_train_0_init_only_v1_4ab9b1",
+    "scientific_parameters_unchanged": true,
+    "old_training_allocator_fraction": 0.2,
+    "old_free_guard_mib": 14000,
+    "actual_training_runner": "scripts/run_part2_focal_stability_resource_v2.py"
+  }
+}

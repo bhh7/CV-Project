@@ -1,0 +1,16 @@
+{
+  "cancelled_attempt": {
+    "status": "cancelled_before_gpu",
+    "retired": true,
+    "pid": 399673,
+    "training_interrupted": false,
+    "reason": "Lower allocator .20 to .18 and free-memory guard14000 to13000, retaining about4GiB allocator headroom; all scientific parameters unchanged",
+    "no_children_or_GPU_context": true
+  },
+  "backup": "C:\\pythonfiles\\cv\\final_backups\\20261125_214652_299787_focal_stability_resource_only_guard_adjustment_before_start_da6349",
+  "cancelled_artifact_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_214105_052653_part2_focal_train_0_init_only_v1_4ab9b1",
+  "scientific_parameters_unchanged": true,
+  "old_training_allocator_fraction": 0.2,
+  "old_free_guard_mib": 14000,
+  "actual_training_runner": "scripts/run_part2_focal_stability_resource_v2.py"
+}

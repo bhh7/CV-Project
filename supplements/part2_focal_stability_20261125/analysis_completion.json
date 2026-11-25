@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "source_sha256": "a7956a5f708cda9ae13aa99ebabb94bd0673208622141bee68853863ec8fc5be",
+  "outputs_sha256": {
+    "verified_results.json": "d3b61c64d87e792a103d9037cfd99851f552dd77b06d36274c5c5c37299287d6",
+    "results.csv": "84c825fda68f5ff835ddc0b328e1557d0e4b97d0f6820213d8258260f47d805e",
+    "focal_multiseed_comparison.png": "bd568737b69233602f6cb80e90e7282d23e3613b7397806a3a05cc75bb064d33",
+    "seed0_fixed_view_comparison.png": "3ed561deeee8a0dfc4bfe8c9db132d94dc8f10f77c224a87ce7150e9c3cd03af"
+  }
+}
