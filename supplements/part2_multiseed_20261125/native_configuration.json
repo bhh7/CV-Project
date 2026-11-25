@@ -1,0 +1,63 @@
+{
+  "python": "/data/disk2/home/rliu595/aiaa3201/envs/i3dgs/bin/python",
+  "repo": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs",
+  "megaloc_source": "/var/tmp/rliu595/i3dgs/sources/MegaLoc-5fe0dd697c4a70ba3e23607f6716ab3c606b16db",
+  "da3_model_dir": "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125/models/DA3-BASE",
+  "historical_models": [
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor25/model",
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor0/model",
+    "/data/disk2/home/rliu595/aiaa3201/experiments/part2_refinement_20261119/Re10k_sparse_v1/floor0/model/refine_001000"
+  ],
+  "working_dir": "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125",
+  "da3_sha256": {
+    "config.json": "5e34115ebc17bd2d8d43033c5f72e9446ac8833fd61d3fa160b7e67e0bb5b7b5",
+    "model.safetensors": "e01067dc1659613083d9145a9a2547ccdbe6ccbbf83c4fe7b3e8a4e2bdae78b5"
+  },
+  "historical_evaluation": "part2_quality_20261125_v2/evaluation/historical",
+  "readonly_asset_sha256": {
+    "/data/disk2/home/qliu608/cv_final/runtime/part2_native_quality_20261125/models/depth_anything_v2_vits.pth": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378"
+  },
+  "native_min_displacement_ratio": 0.005,
+  "threshold_rationale": "Both new branches use 0.5% of image diagonal (1.81px at256) with no25px floor. Training-only quality candidates have >=3.79px ORB median displacement; keep native gate below candidate parallax so it does not discard nearby selected frames. Historical mandatory-stride baselines remain unchanged.",
+  "cuda_memory_fraction": 0.2,
+  "minimum_free_gpu_mib": 14000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_seeds": [
+    1,
+    2
+  ],
+  "selection_sha256": "42b3dc8d1c8a406cde43bc709652f43620604b9d624bd2764b7ca0f681fbe5c0",
+  "protocol_sha256": "2f21deef6ab2fb0b515b9abbbb0c9b4a2dace03eb2da5d36fdf17bfb6ec256be",
+  "frozen_backend": [
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/train.py",
+      "sha256": "5b33e3899d2276ee40ce950a86d4d22fcd64100058b4c1ddeb75a6477ad2fc3a"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/args.py",
+      "sha256": "50904656cb7a1f5a9190e5a3c1c0efceaf429612d8c558b75f0274169d8ae895"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/scene_model.py",
+      "sha256": "cb4449689c08fdf41ed602cdb18c40976f054e58ea19cca320b1ad5dae40052a"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/scene_model_trainer.py",
+      "sha256": "3e7aa7e9de1a14999ca0b44d942069d21ccdb06c47026f9bb64211ea875f3efb"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/scene/keyframe.py",
+      "sha256": "9094edbda1435f99950da4e5f0ef76554b45b664656c139a26850436d1081c94"
+    },
+    {
+      "path": "/data/disk2/home/rliu595/aiaa3201/code/i3dgs/poses/pose_initializer.py",
+      "sha256": "a953c4a8bb5ea8b1580554ca2b0a447eb49eedcdb00e3bf0083f485bc34d87b0"
+    }
+  ],
+  "seed0_reference_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_170822_637386_part2_quality_evaluate_quality_v1_1ed881",
+  "comparison": "Three end-to-end reconstruction seeds with unchanged train/test and fixed selected input identities; retain all seed outcomes, no best-seed selection."
+}

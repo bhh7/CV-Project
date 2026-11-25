@@ -1,0 +1,13 @@
+{
+  "status": "Complete, all three runs retained; this adds counterevidence to the historical single-seed result",
+  "decision": "Retain uniform sampling as the main baseline; quality selection remains an ablation",
+  "finding": "Quality wins seeds 0 and 2 but loses seed 1; mean PSNR and SSIM are lower and mean LPIPS is higher",
+  "screening_access": "Both reconstructions use 10 images; quality selection screens 244 training images, an additional input-access cost",
+  "split": "Same 244 training /35 test frames from one author-source Re10k scene; course-derived holdout8, not Google official per-frame labels",
+  "repetition": "Fresh RGB reconstruction seeds 0/1/2; fixed selected identities. Native deterministic_poses=False, so not bitwise deterministic or solely seed-causal",
+  "diagnostic_only": "Reference intrinsics inspected only after all runs. Focal variation correlates with score variation but is not causal proof",
+  "black_regions": "All six final models have zero measured low-alpha/uncovered-black fractions; natural dark RGB pixels can remain",
+  "metric_policy": "Full original RGB 256x256, float32, mean per-image PSNR; standard 3DGS SSIM; LPIPS VGG v0.1, explicit 2*x-1, normalize=False",
+  "replay": "Server-specific source snapshots require the archived native backend and data layout in native_configuration.json. The compact native launcher and evaluator are the previously published 20261125 scripts",
+  "resume_limit": "Native active-Adam exports pass CPU integrity checks; full native CUDA training resume is not asserted"
+}
