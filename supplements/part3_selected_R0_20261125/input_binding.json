@@ -1,0 +1,35 @@
+{
+  "files": {
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/hierarchy.ply": {
+      "bytes": 11285855,
+      "sha256": "164ea3fe888b5cb3838b95b99300167cc862c27f0c3d762b192e7a867f4a9bad"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/metadata.json": {
+      "bytes": 9693,
+      "sha256": "1a36b94ae7e9fe54a94ba96caaed2c87e7f60b82934bd7bc27b443c67b71d4bc"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/sparse/0/cameras.bin": {
+      "bytes": 488,
+      "sha256": "64aa54daf5ae31f36f08fd4f5c7f6ee06f483d399ed04408b3bb4bdf85ce3f5a"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/sparse/0/images.bin": {
+      "bytes": 828,
+      "sha256": "16069eeab5aec8002e924c5efef3c630c9b4a23509147650e009df475806d918"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/sparse/0/points3D.bin": {
+      "bytes": 8,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/source_protocol.json": {
+      "bytes": 91505,
+      "sha256": "2f21deef6ab2fb0b515b9abbbb0c9b4a2dace03eb2da5d36fdf17bfb6ec256be"
+    },
+    "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/inputs/selection.json": {
+      "bytes": 158649,
+      "sha256": "42b3dc8d1c8a406cde43bc709652f43620604b9d624bd2764b7ca0f681fbe5c0"
+    }
+  },
+  "source_seed": 0,
+  "source_stage": "mapping",
+  "selected_by_test": false
+}

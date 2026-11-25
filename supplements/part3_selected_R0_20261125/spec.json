@@ -1,0 +1,49 @@
+{
+  "python": "/data/disk2/home/qliu608/cv_final/runtime/part3-geoquery-env/bin/python",
+  "source_model": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model",
+  "source_seed": 0,
+  "source_stage": "mapping",
+  "source_choice": "Predeclared before multiseed results; no best-seed selection",
+  "source_files": [
+    {
+      "path": "hierarchy.ply",
+      "bytes": 11285855,
+      "sha256": "164ea3fe888b5cb3838b95b99300167cc862c27f0c3d762b192e7a867f4a9bad"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 9693,
+      "sha256": "1a36b94ae7e9fe54a94ba96caaed2c87e7f60b82934bd7bc27b443c67b71d4bc"
+    },
+    {
+      "path": "sparse/0/cameras.bin",
+      "bytes": 488,
+      "sha256": "64aa54daf5ae31f36f08fd4f5c7f6ee06f483d399ed04408b3bb4bdf85ce3f5a"
+    },
+    {
+      "path": "sparse/0/images.bin",
+      "bytes": 828,
+      "sha256": "16069eeab5aec8002e924c5efef3c630c9b4a23509147650e009df475806d918"
+    },
+    {
+      "path": "sparse/0/points3D.bin",
+      "bytes": 8,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    }
+  ],
+  "source_protocol": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/source_protocol.json",
+  "source_selection": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/inputs/selection.json",
+  "frozen_dependencies": {
+    "scripts/run_part3_server_checked_20261119.py": "77f67143e92c66f095406310162a8fb7a5bd04929ba298397b744f1f5ba465cf",
+    "scripts/run_main_controls_20261120.py": "d99c10e80ad2cba9137231d3a6eafa059127ab24776789b442ebee9fd7270a96",
+    "scripts/run_re10k_paired_20261120.py": "0631befd287eeeef2d860086ba40614f5b4ce25d5f47cbdbf9d7ed3778f551ef",
+    "src/part3/__init__.py": "8d35cf274240b0229b4bcbaddece3a52d1597bb8f48b2b574ab29ecb4e7dbc70",
+    "src/part3/i3dgs_import.py": "30ac47fe3d3f39624bde03fb9a6e04dd49f369da2d877684c586548cf67dd6cf",
+    "src/part3/protocol.py": "c10f5b05b08e726d3992e2553a55082be7a4666fa676068db99cd9c55b880015",
+    "src/part3/geoquery_adapter.py": "2b92a81a2b89cf17e0242989db383b312eb7f92082c12d4ae4300c5c90997430",
+    "src/part1/__init__.py": "0e674e3f8d64d91274171c82a7a4fc9e59707aaa49397594ff5a73c474a65b3e",
+    "src/part1/geometry.py": "135b3b35a79cb6a9a6ce04c5af30373854ce2b8a85a90bb857135163d84a029c",
+    "src/part1/foundation.py": "2cb43d26231e8ab1d259bf3915ae36fc9fb9c43617a995df6c8537b64a96fc86",
+    "src/part1/gs_entry.py": "c8c76e4c1d6ccce4cf7de40912455f42d3435339b067a6772b717387a200716e"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "validated": true,
+  "rows": [
+    {
+      "scene": "Re10k-1",
+      "variant": "initial",
+      "round": 0,
+      "PSNR": 17.022096633911133,
+      "SSIM": 0.6450891494750977,
+      "LPIPS": 0.26264679431915283,
+      "count": 35,
+      "model_sha256": "1f2f2badc8d079f34304ac5bced3bf4f169c48437eef885c1503702605c9a580",
+      "reused": true
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "control",
+      "round": 1,
+      "PSNR": 17.863332748413086,
+      "SSIM": 0.6539392471313477,
+      "LPIPS": 0.15867887437343597,
+      "count": 35,
+      "model_sha256": "f321e61a6abd61af1d451f351d189bbb87f090c2e512ffc24e2da9b54cbbec2c",
+      "reused": false
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "control",
+      "round": 2,
+      "PSNR": 17.877267837524414,
+      "SSIM": 0.6522982716560364,
+      "LPIPS": 0.15201981365680695,
+      "count": 35,
+      "model_sha256": "067fd37f5d10cd18f5f92ff6ab047e45d956d5124ed79e4ecb09747975e7526f",
+      "reused": false
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "gated",
+      "round": 1,
+      "PSNR": 17.87774085998535,
+      "SSIM": 0.6557431817054749,
+      "LPIPS": 0.16047903895378113,
+      "count": 35,
+      "model_sha256": "e9706ad761a24c5bf9cd340c9ef4f73a474e6c09d3d187cb7b5de6c65a682c0f",
+      "reused": false
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "gated",
+      "round": 2,
+      "PSNR": 17.89276885986328,
+      "SSIM": 0.6540751457214355,
+      "LPIPS": 0.15281829237937927,
+      "count": 35,
+      "model_sha256": "6ade0a2368612e095b824021776bba71cdefacb13858e521b0f82204efa4081a",
+      "reused": false
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "direct",
+      "round": 1,
+      "PSNR": 17.879806518554688,
+      "SSIM": 0.6559019088745117,
+      "LPIPS": 0.16048206388950348,
+      "count": 35,
+      "model_sha256": "5937a0aedb5f72c21a87483daf03c3dcbebddf542e3fd0ddbf813a18d5e2cb06",
+      "reused": false
+    },
+    {
+      "scene": "Re10k-1",
+      "variant": "direct",
+      "round": 2,
+      "PSNR": 17.895296096801758,
+      "SSIM": 0.6544241905212402,
+      "LPIPS": 0.15298239886760712,
+      "count": 35,
+      "model_sha256": "c3027bbadae4bcb87e1d7c8efd887047b6cb28329b7d7eeca333baea40b2aab9",
+      "reused": false
+    }
+  ],
+  "independent_cumulative_trajectories": true,
+  "optimizer_updates_per_round": 2000,
+  "common_real_update_slots_paired": true,
+  "real_exposures_matched": false,
+  "total_compute_matched": false,
+  "seeds": [
+    0
+  ],
+  "no_test_selection": true,
+  "round1_generated_pool_shared": true,
+  "round2_generated_from_own_branch": true,
+  "new_selected_R0": true,
+  "source_seed_predeclared": 0,
+  "native_Part2_vs_flat_Part3_metrics_not_interchangeable": true,
+  "source_model_binding_sha256": "d1a80c5baddf70dddfd30922bd42df7821855cd81556af8286915efa7e307f15"
+}

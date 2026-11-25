@@ -1,0 +1,137 @@
+{
+  "start": 0,
+  "end": 2000,
+  "updates": 2000,
+  "elapsed_seconds": 83.16575914807618,
+  "real_updates": 1500,
+  "pseudo_updates": 500,
+  "sampling_policy": "precomputed per-round real schedule; pseudo global_iteration_mod4",
+  "variant": "direct",
+  "sampling_sha256": "eebdcc861f8ef4d037f06f1ac81b3a5154ab0ef77ff52ae99070353669134bed",
+  "pseudo_observations": 4,
+  "peak_allocated_gib": 0.07644224166870117,
+  "loss_samples": [
+    {
+      "iteration": 100,
+      "loss": 0.0031180987134575844,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 200,
+      "loss": 0.00317397341132164,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 300,
+      "loss": 0.003993690479546785,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 400,
+      "loss": 0.005747389513999224,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 500,
+      "loss": 0.004103750456124544,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 600,
+      "loss": 0.003315022913739085,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 700,
+      "loss": 0.0036773693282157183,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 800,
+      "loss": 0.005406448617577553,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 900,
+      "loss": 0.004210548009723425,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1000,
+      "loss": 0.0034687609877437353,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1100,
+      "loss": 0.003968322183936834,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1200,
+      "loss": 0.00580747053027153,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1300,
+      "loss": 0.004245916847139597,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1400,
+      "loss": 0.0034690627362579107,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1500,
+      "loss": 0.004109708126634359,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1600,
+      "loss": 0.005611601751297712,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1700,
+      "loss": 0.00436053890734911,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1800,
+      "loss": 0.003502350067719817,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 1900,
+      "loss": 0.004130292218178511,
+      "gaussians": 42743,
+      "pseudo": true
+    },
+    {
+      "iteration": 2000,
+      "loss": 0.00617526238784194,
+      "gaussians": 42743,
+      "pseudo": true
+    }
+  ],
+  "fixed_estimated_cameras": true,
+  "test_rgb_read": false
+}

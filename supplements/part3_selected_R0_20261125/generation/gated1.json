@@ -1,0 +1,522 @@
+[
+  {
+    "id": "r1_interval001_t50",
+    "round": 1,
+    "interval_index": 1,
+    "source_names": [
+      "00030.png",
+      "00074.png"
+    ],
+    "t": 0.5,
+    "baseline_score": 1.8767968592488187,
+    "K": [
+      [
+        216.67337036132812,
+        0.0,
+        127.5
+      ],
+      [
+        0.0,
+        216.67337036132812,
+        127.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "w2c": [
+      [
+        0.9969406641848954,
+        -0.0063351825186340775,
+        0.07790492639772728,
+        0.020094337977900528
+      ],
+      [
+        0.006848094559003489,
+        0.9999565896111803,
+        -0.006318424968957625,
+        -0.02726937146215968
+      ],
+      [
+        -0.07786151613917275,
+        0.006832595087738885,
+        0.9969407705319691,
+        0.8020990363691677
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 256,
+    "height": 256,
+    "intrinsic_policy": "Use real reference K scaled with PIL pixel centers; shared target/ref K",
+    "accepted": true,
+    "gate": {
+      "pixels": 65536,
+      "valid_target_geometry": 65096,
+      "inside_reference": 65080,
+      "depth_consistent": 61222,
+      "accepted": 58520,
+      "accepted_fraction": 0.8929443359375,
+      "mean_weight": 0.5901650190353394,
+      "min_alpha": 0.5,
+      "relative_depth": 0.1,
+      "max_photo": 0.25,
+      "depth_convention": "OpenCV camera Z, same reconstructed scene scale",
+      "depth_sampling": "nearest",
+      "rgb_sampling": "bilinear",
+      "training_only": true
+    },
+    "diffusion": {
+      "method": "official_geoquery_win3_down1",
+      "source_revision": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+      "source_file_sha256": {
+        "src/adaptive_feature_fusion.py": "77257758ec5a28e1d713942de6711a818f1ad6476f7b723341d1a6fb2b85ba1f",
+        "src/colmap_loader.py": "d0ca8e14e60f49548c03d3050b980f7e08b0004618bf42fba6b9ec977e54d036",
+        "src/dataset.py": "f8518f695a1c5a63653b0a4b823ef31d48b1f512a8e840e92511d7af6838cab6",
+        "src/geometry_guided_attention.py": "24ee2195065eb23869fdbfe535865b106a4888e91cda4a985445fce7f9de5ded",
+        "src/geometry_utils.py": "b7b741bba9ec58cb85de3a27aae1ab600f25bdaa29ecd4a04e64576c7c4e8697",
+        "src/geoquery_unet.py": "1de431d70636fc7aa3a8fe66e2bb2f4b7a23fb150c5dca2256c516a9aa06f440",
+        "src/loss.py": "b3116278b5a82924d5994b0ef60f58c718431573ce3d3ac97036ccec771f506c",
+        "src/model.py": "0b8afdb679cba639f9f70531b9d9165521ce521068968bfcbb09145c833a57d8",
+        "src/softsplat.py": "3c0b3427389f0668e85aca25121f56645d9449430ebefc1912997d9db40db755",
+        "src/train_geoquery.py": "2ca20d915565b0072fdc38f93de2fd3612175a5233f8a87b9111a66b2f887860",
+        "src/training_utils.py": "3c4c4d2226e230b1b6654ad845c2e62dfea81a5054d926f3c675e042054f0e1d"
+      },
+      "checkpoint_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_expected_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_sha256_verified": true,
+      "checkpoint_weights_only": true,
+      "base_model_id": "stabilityai/sd-turbo",
+      "base_model_directory": "/data/disk2/home/qliu608/cv_final/weights/part3/sd-turbo",
+      "local_files_only": true,
+      "generation_size_wh": [
+        256,
+        256
+      ],
+      "reference_depth_positive_fraction": 0.9882965087890625,
+      "pose_input_convention": "OpenCV world-to-camera; internally inverted to c2w",
+      "shared_intrinsics": [
+        [
+          216.67337036132812,
+          0.0,
+          127.5
+        ],
+        [
+          0.0,
+          216.67337036132812,
+          127.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 1,
+      "precision": "float32; autocast/TF32 disabled",
+      "elapsed_refiner_seconds": 5.103608846664429,
+      "upstream_model_files_edited": false
+    },
+    "image": "generation/round1/r1_interval001_t50/generated.png",
+    "weights": "generation/round1/r1_interval001_t50/weights.npy",
+    "source_checkpoint_sha256": "1f2f2badc8d079f34304ac5bced3bf4f169c48437eef885c1503702605c9a580",
+    "generated_sha256": "129b3c2b862aba2e0c6356efd483f87e8533e17dbde477183574827045688534",
+    "weights_sha256": "0855c43b362fa3bae2e9e7c0b7fd2f46ff4a616b58e26b9a7f54926349bbaa4b"
+  },
+  {
+    "id": "r1_interval008_t50",
+    "round": 1,
+    "interval_index": 8,
+    "source_names": [
+      "00225.png",
+      "00273.png"
+    ],
+    "t": 0.5,
+    "baseline_score": 1.4883134738132608,
+    "K": [
+      [
+        216.67337036132812,
+        0.0,
+        127.5
+      ],
+      [
+        0.0,
+        216.67337036132812,
+        127.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "w2c": [
+      [
+        0.9684655462790464,
+        0.006389108587252794,
+        -0.24906558365596923,
+        -0.00441352793707997
+      ],
+      [
+        -0.005460182868778949,
+        0.9999753232407268,
+        0.004420329472270445,
+        0.005182881527776274
+      ],
+      [
+        0.2490876794895079,
+        -0.0029209931640150114,
+        0.9684765333891514,
+        -0.2991245355888473
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 256,
+    "height": 256,
+    "intrinsic_policy": "Use real reference K scaled with PIL pixel centers; shared target/ref K",
+    "accepted": true,
+    "gate": {
+      "pixels": 65536,
+      "valid_target_geometry": 65536,
+      "inside_reference": 57276,
+      "depth_consistent": 50639,
+      "accepted": 49745,
+      "accepted_fraction": 0.7590484619140625,
+      "mean_weight": 0.5625048875808716,
+      "min_alpha": 0.5,
+      "relative_depth": 0.1,
+      "max_photo": 0.25,
+      "depth_convention": "OpenCV camera Z, same reconstructed scene scale",
+      "depth_sampling": "nearest",
+      "rgb_sampling": "bilinear",
+      "training_only": true
+    },
+    "diffusion": {
+      "method": "official_geoquery_win3_down1",
+      "source_revision": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+      "source_file_sha256": {
+        "src/adaptive_feature_fusion.py": "77257758ec5a28e1d713942de6711a818f1ad6476f7b723341d1a6fb2b85ba1f",
+        "src/colmap_loader.py": "d0ca8e14e60f49548c03d3050b980f7e08b0004618bf42fba6b9ec977e54d036",
+        "src/dataset.py": "f8518f695a1c5a63653b0a4b823ef31d48b1f512a8e840e92511d7af6838cab6",
+        "src/geometry_guided_attention.py": "24ee2195065eb23869fdbfe535865b106a4888e91cda4a985445fce7f9de5ded",
+        "src/geometry_utils.py": "b7b741bba9ec58cb85de3a27aae1ab600f25bdaa29ecd4a04e64576c7c4e8697",
+        "src/geoquery_unet.py": "1de431d70636fc7aa3a8fe66e2bb2f4b7a23fb150c5dca2256c516a9aa06f440",
+        "src/loss.py": "b3116278b5a82924d5994b0ef60f58c718431573ce3d3ac97036ccec771f506c",
+        "src/model.py": "0b8afdb679cba639f9f70531b9d9165521ce521068968bfcbb09145c833a57d8",
+        "src/softsplat.py": "3c0b3427389f0668e85aca25121f56645d9449430ebefc1912997d9db40db755",
+        "src/train_geoquery.py": "2ca20d915565b0072fdc38f93de2fd3612175a5233f8a87b9111a66b2f887860",
+        "src/training_utils.py": "3c4c4d2226e230b1b6654ad845c2e62dfea81a5054d926f3c675e042054f0e1d"
+      },
+      "checkpoint_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_expected_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_sha256_verified": true,
+      "checkpoint_weights_only": true,
+      "base_model_id": "stabilityai/sd-turbo",
+      "base_model_directory": "/data/disk2/home/qliu608/cv_final/weights/part3/sd-turbo",
+      "local_files_only": true,
+      "generation_size_wh": [
+        256,
+        256
+      ],
+      "reference_depth_positive_fraction": 1.0,
+      "pose_input_convention": "OpenCV world-to-camera; internally inverted to c2w",
+      "shared_intrinsics": [
+        [
+          216.67337036132812,
+          0.0,
+          127.5
+        ],
+        [
+          0.0,
+          216.67337036132812,
+          127.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 1,
+      "precision": "float32; autocast/TF32 disabled",
+      "elapsed_refiner_seconds": 0.7756118774414062,
+      "upstream_model_files_edited": false
+    },
+    "image": "generation/round1/r1_interval008_t50/generated.png",
+    "weights": "generation/round1/r1_interval008_t50/weights.npy",
+    "source_checkpoint_sha256": "1f2f2badc8d079f34304ac5bced3bf4f169c48437eef885c1503702605c9a580",
+    "generated_sha256": "f4c3d0d7efa43a7a89ccbcd5346f8952641365c6aec8c3951714ff7244ef3c49",
+    "weights_sha256": "f89ba36e34a0c6aa7b69ce92230f66af52b629d0c3556a73d647853cb306884b"
+  },
+  {
+    "id": "r1_interval005_t50",
+    "round": 1,
+    "interval_index": 5,
+    "source_names": [
+      "00149.png",
+      "00194.png"
+    ],
+    "t": 0.5,
+    "baseline_score": 1.3933817315629726,
+    "K": [
+      [
+        216.67337036132812,
+        0.0,
+        127.5
+      ],
+      [
+        0.0,
+        216.67337036132812,
+        127.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "w2c": [
+      [
+        0.9998482404102103,
+        -0.004690326964394956,
+        0.016777871783211332,
+        -0.011945839681454289
+      ],
+      [
+        0.004671464408577568,
+        0.999988412047979,
+        0.0011632669690237894,
+        -0.001068717433609373
+      ],
+      [
+        -0.016783133464469694,
+        -0.0010847132012188046,
+        0.9998585649122506,
+        0.08131993662869975
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 256,
+    "height": 256,
+    "intrinsic_policy": "Use real reference K scaled with PIL pixel centers; shared target/ref K",
+    "accepted": true,
+    "gate": {
+      "pixels": 65536,
+      "valid_target_geometry": 65536,
+      "inside_reference": 65536,
+      "depth_consistent": 57224,
+      "accepted": 56674,
+      "accepted_fraction": 0.864776611328125,
+      "mean_weight": 0.6438217759132385,
+      "min_alpha": 0.5,
+      "relative_depth": 0.1,
+      "max_photo": 0.25,
+      "depth_convention": "OpenCV camera Z, same reconstructed scene scale",
+      "depth_sampling": "nearest",
+      "rgb_sampling": "bilinear",
+      "training_only": true
+    },
+    "diffusion": {
+      "method": "official_geoquery_win3_down1",
+      "source_revision": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+      "source_file_sha256": {
+        "src/adaptive_feature_fusion.py": "77257758ec5a28e1d713942de6711a818f1ad6476f7b723341d1a6fb2b85ba1f",
+        "src/colmap_loader.py": "d0ca8e14e60f49548c03d3050b980f7e08b0004618bf42fba6b9ec977e54d036",
+        "src/dataset.py": "f8518f695a1c5a63653b0a4b823ef31d48b1f512a8e840e92511d7af6838cab6",
+        "src/geometry_guided_attention.py": "24ee2195065eb23869fdbfe535865b106a4888e91cda4a985445fce7f9de5ded",
+        "src/geometry_utils.py": "b7b741bba9ec58cb85de3a27aae1ab600f25bdaa29ecd4a04e64576c7c4e8697",
+        "src/geoquery_unet.py": "1de431d70636fc7aa3a8fe66e2bb2f4b7a23fb150c5dca2256c516a9aa06f440",
+        "src/loss.py": "b3116278b5a82924d5994b0ef60f58c718431573ce3d3ac97036ccec771f506c",
+        "src/model.py": "0b8afdb679cba639f9f70531b9d9165521ce521068968bfcbb09145c833a57d8",
+        "src/softsplat.py": "3c0b3427389f0668e85aca25121f56645d9449430ebefc1912997d9db40db755",
+        "src/train_geoquery.py": "2ca20d915565b0072fdc38f93de2fd3612175a5233f8a87b9111a66b2f887860",
+        "src/training_utils.py": "3c4c4d2226e230b1b6654ad845c2e62dfea81a5054d926f3c675e042054f0e1d"
+      },
+      "checkpoint_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_expected_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_sha256_verified": true,
+      "checkpoint_weights_only": true,
+      "base_model_id": "stabilityai/sd-turbo",
+      "base_model_directory": "/data/disk2/home/qliu608/cv_final/weights/part3/sd-turbo",
+      "local_files_only": true,
+      "generation_size_wh": [
+        256,
+        256
+      ],
+      "reference_depth_positive_fraction": 1.0,
+      "pose_input_convention": "OpenCV world-to-camera; internally inverted to c2w",
+      "shared_intrinsics": [
+        [
+          216.67337036132812,
+          0.0,
+          127.5
+        ],
+        [
+          0.0,
+          216.67337036132812,
+          127.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 1,
+      "precision": "float32; autocast/TF32 disabled",
+      "elapsed_refiner_seconds": 0.7845532894134521,
+      "upstream_model_files_edited": false
+    },
+    "image": "generation/round1/r1_interval005_t50/generated.png",
+    "weights": "generation/round1/r1_interval005_t50/weights.npy",
+    "source_checkpoint_sha256": "1f2f2badc8d079f34304ac5bced3bf4f169c48437eef885c1503702605c9a580",
+    "generated_sha256": "5a3a5dd9aeb59e9d18c4be1a2f5fd013d1278754f79e1be3cb20a8eefa41eba1",
+    "weights_sha256": "349ef2db2bd567e498f905314843cef81880a01d00b86890aba48e263e61f3b7"
+  },
+  {
+    "id": "r1_interval002_t50",
+    "round": 1,
+    "interval_index": 2,
+    "source_names": [
+      "00074.png",
+      "00106.png"
+    ],
+    "t": 0.5,
+    "baseline_score": 1.2014436841737313,
+    "K": [
+      [
+        216.67337036132812,
+        0.0,
+        127.5
+      ],
+      [
+        0.0,
+        216.67337036132812,
+        127.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "w2c": [
+      [
+        0.9987799323696528,
+        -0.0047845757489360955,
+        0.04915032584403426,
+        0.00042841541829499036
+      ],
+      [
+        0.004955156508450353,
+        0.99998211404295,
+        -0.003349331003292243,
+        -0.01856974496404393
+      ],
+      [
+        -0.049133421615523705,
+        0.0035887921499503294,
+        0.9987857765563424,
+        0.5443999154736373
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 256,
+    "height": 256,
+    "intrinsic_policy": "Use real reference K scaled with PIL pixel centers; shared target/ref K",
+    "accepted": true,
+    "gate": {
+      "pixels": 65536,
+      "valid_target_geometry": 65536,
+      "inside_reference": 65536,
+      "depth_consistent": 64965,
+      "accepted": 64219,
+      "accepted_fraction": 0.9799041748046875,
+      "mean_weight": 0.7732750773429871,
+      "min_alpha": 0.5,
+      "relative_depth": 0.1,
+      "max_photo": 0.25,
+      "depth_convention": "OpenCV camera Z, same reconstructed scene scale",
+      "depth_sampling": "nearest",
+      "rgb_sampling": "bilinear",
+      "training_only": true
+    },
+    "diffusion": {
+      "method": "official_geoquery_win3_down1",
+      "source_revision": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+      "source_file_sha256": {
+        "src/adaptive_feature_fusion.py": "77257758ec5a28e1d713942de6711a818f1ad6476f7b723341d1a6fb2b85ba1f",
+        "src/colmap_loader.py": "d0ca8e14e60f49548c03d3050b980f7e08b0004618bf42fba6b9ec977e54d036",
+        "src/dataset.py": "f8518f695a1c5a63653b0a4b823ef31d48b1f512a8e840e92511d7af6838cab6",
+        "src/geometry_guided_attention.py": "24ee2195065eb23869fdbfe535865b106a4888e91cda4a985445fce7f9de5ded",
+        "src/geometry_utils.py": "b7b741bba9ec58cb85de3a27aae1ab600f25bdaa29ecd4a04e64576c7c4e8697",
+        "src/geoquery_unet.py": "1de431d70636fc7aa3a8fe66e2bb2f4b7a23fb150c5dca2256c516a9aa06f440",
+        "src/loss.py": "b3116278b5a82924d5994b0ef60f58c718431573ce3d3ac97036ccec771f506c",
+        "src/model.py": "0b8afdb679cba639f9f70531b9d9165521ce521068968bfcbb09145c833a57d8",
+        "src/softsplat.py": "3c0b3427389f0668e85aca25121f56645d9449430ebefc1912997d9db40db755",
+        "src/train_geoquery.py": "2ca20d915565b0072fdc38f93de2fd3612175a5233f8a87b9111a66b2f887860",
+        "src/training_utils.py": "3c4c4d2226e230b1b6654ad845c2e62dfea81a5054d926f3c675e042054f0e1d"
+      },
+      "checkpoint_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_expected_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+      "checkpoint_sha256_verified": true,
+      "checkpoint_weights_only": true,
+      "base_model_id": "stabilityai/sd-turbo",
+      "base_model_directory": "/data/disk2/home/qliu608/cv_final/weights/part3/sd-turbo",
+      "local_files_only": true,
+      "generation_size_wh": [
+        256,
+        256
+      ],
+      "reference_depth_positive_fraction": 1.0,
+      "pose_input_convention": "OpenCV world-to-camera; internally inverted to c2w",
+      "shared_intrinsics": [
+        [
+          216.67337036132812,
+          0.0,
+          127.5
+        ],
+        [
+          0.0,
+          216.67337036132812,
+          127.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 1,
+      "precision": "float32; autocast/TF32 disabled",
+      "elapsed_refiner_seconds": 0.439694881439209,
+      "upstream_model_files_edited": false
+    },
+    "image": "generation/round1/r1_interval002_t50/generated.png",
+    "weights": "generation/round1/r1_interval002_t50/weights.npy",
+    "source_checkpoint_sha256": "1f2f2badc8d079f34304ac5bced3bf4f169c48437eef885c1503702605c9a580",
+    "generated_sha256": "209e3c8ae6144ebbdadf9662218e3bf5a518921b65e728803f7c39036c8974b8",
+    "weights_sha256": "d04e032480f5655b0da5c09010922c6e23727e7afd0caf91614ae9f6808e4ab9"
+  }
+]

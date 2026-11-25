@@ -1,0 +1,9 @@
+{
+  "scope": "Separate conditional seed0 selected-R0 study; never select the best seed or merge native Part2 and flat Part3 absolute metrics",
+  "initialization": "Predeclared seed0 mapping R0, fixed finest leaves/cameras/intrinsics/exposure; shared fresh standard3DGS Adam, no native optimizer conversion",
+  "comparison": "Control/gated/direct each have 2000 updates per round, 4000 cumulative. Generated branches replace 500 real updates per round with pseudo updates",
+  "pairing": "Identical R1 generated pool, common real-camera choices at common update slots; R2 generated from each branch own R1 model",
+  "fairness_limit": "Matched updates, not matched real supervision or total generation compute; one scene and one predeclared seed",
+  "validation": "Checkpoint ancestry/Adam continuity, source hashes, fixed topology, input/target pairing, 245 original render/GT pairs independently checked",
+  "replay": "Frozen production sources and server-specific orchestration are retained; they require the original dependencies/data/weights. No test-based hyperparameter change or rollback"
+}

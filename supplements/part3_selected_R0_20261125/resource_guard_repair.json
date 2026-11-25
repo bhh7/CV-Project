@@ -1,0 +1,17 @@
+{
+  "verified_backup": "C:\\pythonfiles\\cv\\final_backups\\20261125_191416_799913_part3_fix_CPU_only_copy_guard_before_resuming_a4c378",
+  "cancelled": {
+    "status": "cancelled_before_gpu",
+    "reason": "CPU-only R1 pool copy incorrectly required24GiB; no model or pool output created",
+    "pid": 371670,
+    "training_interrupted": false
+  },
+  "generation_memory_guard_mib": 22528,
+  "old_guard_mib": 24576,
+  "cuda_memory_cap_unchanged": 0.38,
+  "training_config_unchanged": true,
+  "sources": [
+    "scripts/run_part3_selected_re10k_guard_v2.py",
+    "scripts/watch_part3_selected_re10k_guard_v2.py"
+  ]
+}

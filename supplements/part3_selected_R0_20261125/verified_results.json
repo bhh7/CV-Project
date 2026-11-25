@@ -1,0 +1,192 @@
+{
+  "verification_status": "passed",
+  "rows": [
+    {
+      "variant": "initial",
+      "round": 0,
+      "iteration": 0,
+      "test_images": 35,
+      "PSNR": 17.022096633911133,
+      "SSIM": 0.6450891494750977,
+      "LPIPS": 0.26264679431915283
+    },
+    {
+      "variant": "control",
+      "round": 1,
+      "iteration": 2000,
+      "test_images": 35,
+      "PSNR": 17.863332748413086,
+      "SSIM": 0.6539392471313477,
+      "LPIPS": 0.15867887437343597
+    },
+    {
+      "variant": "control",
+      "round": 2,
+      "iteration": 4000,
+      "test_images": 35,
+      "PSNR": 17.877267837524414,
+      "SSIM": 0.6522982716560364,
+      "LPIPS": 0.15201981365680695
+    },
+    {
+      "variant": "gated",
+      "round": 1,
+      "iteration": 2000,
+      "test_images": 35,
+      "PSNR": 17.87774085998535,
+      "SSIM": 0.6557431817054749,
+      "LPIPS": 0.16047903895378113
+    },
+    {
+      "variant": "gated",
+      "round": 2,
+      "iteration": 4000,
+      "test_images": 35,
+      "PSNR": 17.89276885986328,
+      "SSIM": 0.6540751457214355,
+      "LPIPS": 0.15281829237937927
+    },
+    {
+      "variant": "direct",
+      "round": 1,
+      "iteration": 2000,
+      "test_images": 35,
+      "PSNR": 17.879806518554688,
+      "SSIM": 0.6559019088745117,
+      "LPIPS": 0.16048206388950348
+    },
+    {
+      "variant": "direct",
+      "round": 2,
+      "iteration": 4000,
+      "test_images": 35,
+      "PSNR": 17.895296096801758,
+      "SSIM": 0.6544241905212402,
+      "LPIPS": 0.15298239886760712
+    }
+  ],
+  "generated_minus_matched_control": [
+    {
+      "variant": "gated",
+      "round": 1,
+      "PSNR": 0.014408111572265625,
+      "SSIM": 0.0018039345741271973,
+      "LPIPS": 0.0018001645803451538
+    },
+    {
+      "variant": "direct",
+      "round": 1,
+      "PSNR": 0.016473770141601562,
+      "SSIM": 0.0019626617431640625,
+      "LPIPS": 0.0018031895160675049
+    },
+    {
+      "variant": "gated",
+      "round": 2,
+      "PSNR": 0.015501022338867188,
+      "SSIM": 0.00177687406539917,
+      "LPIPS": 0.0007984787225723267
+    },
+    {
+      "variant": "direct",
+      "round": 2,
+      "PSNR": 0.01802825927734375,
+      "SSIM": 0.0021259188652038574,
+      "LPIPS": 0.0009625852108001709
+    }
+  ],
+  "verified_render_GT_pairs": 245,
+  "review": [
+    {
+      "variant": "initial",
+      "round": 0,
+      "pairs": 35,
+      "max_independent_PSNR_error": 1.5205292100972656e-06
+    },
+    {
+      "variant": "control",
+      "round": 1,
+      "pairs": 35,
+      "max_independent_PSNR_error": 2.1232596054687747e-06
+    },
+    {
+      "variant": "control",
+      "round": 2,
+      "pairs": 35,
+      "max_independent_PSNR_error": 2.041317436862755e-06
+    },
+    {
+      "variant": "gated",
+      "round": 1,
+      "pairs": 35,
+      "max_independent_PSNR_error": 2.3792041226045058e-06
+    },
+    {
+      "variant": "gated",
+      "round": 2,
+      "pairs": 35,
+      "max_independent_PSNR_error": 1.907111645493842e-06
+    },
+    {
+      "variant": "direct",
+      "round": 1,
+      "pairs": 35,
+      "max_independent_PSNR_error": 1.4955083429413207e-06
+    },
+    {
+      "variant": "direct",
+      "round": 2,
+      "pairs": 35,
+      "max_independent_PSNR_error": 2.400236127186872e-06
+    }
+  ],
+  "final_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_193844_797806_part3_selected_validate_initial_0_v1_c79db1",
+  "same_test_camera_mapping": true,
+  "frozen_configuration": {
+    "schema": 1,
+    "experiment": "part3_selected_re10k_20261125_v1",
+    "route": "Quality-selected Part2 seed0 mapping R0; fresh standard3DGS Adam shared by all Part3 branches",
+    "scenes": [
+      "Re10k-1"
+    ],
+    "baseline_steps": 0,
+    "round_steps": 2000,
+    "rounds": 2,
+    "seed": 0,
+    "position_lr_max_steps": 4000,
+    "densify_until": 0,
+    "max_gaussians": 180000,
+    "pseudo_weight": 0.1,
+    "pseudo_step_fraction": 0.25,
+    "targets_per_round": 4,
+    "generated_long_edge": 512,
+    "minimum_accepted_pixel_fraction": 0.01,
+    "consistency": {
+      "min_alpha": 0.5,
+      "relative_depth": 0.1,
+      "max_photo": 0.25
+    },
+    "reference_depth": "Current reconstructed Gaussian expected camera-Z and alpha; training views only",
+    "test_protocol": "Original fixed test names/resolution; single sparse-train global Sim3; no test optimization",
+    "metrics": "float32 full RGB; mean per-image PSNR; GS Gaussian11 sigma1.5 zero-pad5 SSIM; LPIPS VGG v0.1 explicit 2*x-1 normalize=False",
+    "control": "Independent real-only2000/4000 cumulative updates from shared R0",
+    "part2_status": "Predeclared selected seed0 before multiseed evaluation; no best-seed or test-based R0 selection",
+    "import_policy": "All hierarchy leaves, same global raw Gaussian parameters, SH layout conversion only; hierarchy LOD replaced by fixed finest leaf set",
+    "optimizer_policy": "Part2 active native Adam is archived but not converted between optimizers; fresh standard3DGS Adam for every branch",
+    "no_generation_improvement_guaranteed": true,
+    "source_model": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model",
+    "source_binding_sha256": "d1a80c5baddf70dddfd30922bd42df7821855cd81556af8286915efa7e307f15",
+    "source_mapping_steps": 90,
+    "source_additional_refinement_steps": 0,
+    "branches": {
+      "control": "2000 real/round",
+      "gated": "1500 real +500 consistency-weighted pseudo/round",
+      "direct": "1500 real +500 unit-weight pseudo/round"
+    },
+    "sampling": "Same precomputed real-camera schedule at common global slots; matched updates, not real exposures or total compute",
+    "generation": "Round1 gated/direct share identical generated pool; each Round2 uses its own branch Round1 model",
+    "topology": "Frozen native finest leaves, estimated cameras, intrinsics and exposure; no densification",
+    "cohort_boundary": "Separate new R0/cohort; old Part3 results are not overwritten or mixed numerically"
+  },
+  "limits": "New seed0 selected-R0 cohort, not a Part3 end-to-end multi-seed result. Matched update counts/common real slots, not real supervision or total compute. Native Part2 and flat Part3 metric values must not be mixed."
+}

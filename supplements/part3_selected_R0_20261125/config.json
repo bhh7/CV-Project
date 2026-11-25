@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "experiment": "part3_selected_re10k_20261125_v1",
+  "route": "Quality-selected Part2 seed0 mapping R0; fresh standard3DGS Adam shared by all Part3 branches",
+  "scenes": [
+    "Re10k-1"
+  ],
+  "baseline_steps": 0,
+  "round_steps": 2000,
+  "rounds": 2,
+  "seed": 0,
+  "position_lr_max_steps": 4000,
+  "densify_until": 0,
+  "max_gaussians": 180000,
+  "pseudo_weight": 0.1,
+  "pseudo_step_fraction": 0.25,
+  "targets_per_round": 4,
+  "generated_long_edge": 512,
+  "minimum_accepted_pixel_fraction": 0.01,
+  "consistency": {
+    "min_alpha": 0.5,
+    "relative_depth": 0.1,
+    "max_photo": 0.25
+  },
+  "reference_depth": "Current reconstructed Gaussian expected camera-Z and alpha; training views only",
+  "test_protocol": "Original fixed test names/resolution; single sparse-train global Sim3; no test optimization",
+  "metrics": "float32 full RGB; mean per-image PSNR; GS Gaussian11 sigma1.5 zero-pad5 SSIM; LPIPS VGG v0.1 explicit 2*x-1 normalize=False",
+  "control": "Independent real-only2000/4000 cumulative updates from shared R0",
+  "part2_status": "Predeclared selected seed0 before multiseed evaluation; no best-seed or test-based R0 selection",
+  "import_policy": "All hierarchy leaves, same global raw Gaussian parameters, SH layout conversion only; hierarchy LOD replaced by fixed finest leaf set",
+  "optimizer_policy": "Part2 active native Adam is archived but not converted between optimizers; fresh standard3DGS Adam for every branch",
+  "no_generation_improvement_guaranteed": true,
+  "source_model": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model",
+  "source_binding_sha256": "d1a80c5baddf70dddfd30922bd42df7821855cd81556af8286915efa7e307f15",
+  "source_mapping_steps": 90,
+  "source_additional_refinement_steps": 0,
+  "branches": {
+    "control": "2000 real/round",
+    "gated": "1500 real +500 consistency-weighted pseudo/round",
+    "direct": "1500 real +500 unit-weight pseudo/round"
+  },
+  "sampling": "Same precomputed real-camera schedule at common global slots; matched updates, not real exposures or total compute",
+  "generation": "Round1 gated/direct share identical generated pool; each Round2 uses its own branch Round1 model",
+  "topology": "Frozen native finest leaves, estimated cameras, intrinsics and exposure; no densification",
+  "cohort_boundary": "Separate new R0/cohort; old Part3 results are not overwritten or mixed numerically"
+}

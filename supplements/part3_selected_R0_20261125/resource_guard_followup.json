@@ -1,0 +1,5 @@
+{
+  "planned_allocator_cap_reduction_executed": false,
+  "reason": "Fresh completion showed gated round2 generation had already finished while reviewing older waiting logs; retain guard_v2 and unchanged0.38 generation cap",
+  "running_training_was_interrupted": false
+}
