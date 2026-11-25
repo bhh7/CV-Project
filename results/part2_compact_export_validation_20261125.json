@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "variant": "uniform",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/uniform/model",
+      "additional_steps": 0,
+      "active_gaussians": 43255,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30645909,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "0902b98fb3330ee56f19dbef1d93dbabb5702c98e8fdeecb0a6237a19838f449",
+        "hierarchy.ply": "db069089311096fc93680ea1220dcc8fc467e26e7a56c98875a8aad183e0a5f6"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/uniform/model/refine_000300",
+      "additional_steps": 300,
+      "active_gaussians": 43255,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30645909,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "240e720842fb6f265ada4a50d4889c34284df6528a472f558fe1d61c879b5395",
+        "hierarchy.ply": "739ee660abc0c21700804f7e0804b01e96899a045adbf2c806bad63ccd2e3ebf"
+      }
+    },
+    {
+      "variant": "uniform",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/uniform/model/refine_001000",
+      "additional_steps": 1000,
+      "active_gaussians": 43255,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30645973,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "12e7668ff0c431b18fa8f4fbf9e80d1db44ad7bb8017c6f0a5beab76f7052086",
+        "hierarchy.ply": "d443de87d57a69ad1e378dd4259f41ef831db4ddde04b17449a71e8263b95e2a"
+      }
+    },
+    {
+      "variant": "quality",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model",
+      "additional_steps": 0,
+      "active_gaussians": 42743,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30283413,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "48a5172784d3f8fbdba548dcfa3ad93916606c743cd0f078bf87edb536ce1839",
+        "hierarchy.ply": "164ea3fe888b5cb3838b95b99300167cc862c27f0c3d762b192e7a867f4a9bad"
+      }
+    },
+    {
+      "variant": "quality",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/refine_000300",
+      "additional_steps": 300,
+      "active_gaussians": 42743,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30283413,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "5a8ea414bce107b6f64b273643c166f8a86f7587473007a0fc12d7fc577a3d2d",
+        "hierarchy.ply": "7d3ce313227398f9da0c0800e2047419adee2591223457228c6717eeb4424933"
+      }
+    },
+    {
+      "variant": "quality",
+      "path": "/var/tmp/qliu608/cv_final/experiments/part2_quality_20261125_v6/quality/model/refine_001000",
+      "additional_steps": 1000,
+      "active_gaussians": 42743,
+      "reserved_capacity_not_archived": 2000000,
+      "finite_adam_parameter_arrays": 18,
+      "bitwise_PLY_parameter_groups": [
+        "xyz",
+        "f_dc",
+        "opacity",
+        "scaling",
+        "rotation"
+      ],
+      "checkpoint_bytes": 30283477,
+      "read_only_hashes": {
+        "gaussian_adam_state.pth": "68d66824b73ea59c9bd2d5bfac8c5d3964fdb96abf905f0defae7957d1701de3",
+        "hierarchy.ply": "89eb9130a7242fc417ecc097361b51bdd283ac7f51760357443feefa40345ae4"
+      }
+    }
+  ],
+  "scope": "CPU active-state and native export checks; full CUDA training resume not tested"
+}
