@@ -1,0 +1,118 @@
+{
+  "status": "NEW_TRAINING_PENDING_SHARED_GPU; historical diagnostics completed",
+  "task": "Re10k training-only keyframe selection ablation, not a complete GraphGS/RegGS reproduction",
+  "screened_training_images": 244,
+  "reconstruction_budget": 10,
+  "test_images": 35,
+  "uniform_names": [
+    "00001.png",
+    "00031.png",
+    "00061.png",
+    "00091.png",
+    "00121.png",
+    "00151.png",
+    "00181.png",
+    "00211.png",
+    "00241.png",
+    "00271.png"
+  ],
+  "quality_names": [
+    "00006.png",
+    "00030.png",
+    "00074.png",
+    "00106.png",
+    "00135.png",
+    "00149.png",
+    "00194.png",
+    "00205.png",
+    "00225.png",
+    "00273.png"
+  ],
+  "test_names": [
+    "00000.png",
+    "00008.png",
+    "00016.png",
+    "00024.png",
+    "00032.png",
+    "00040.png",
+    "00048.png",
+    "00056.png",
+    "00064.png",
+    "00072.png",
+    "00080.png",
+    "00088.png",
+    "00096.png",
+    "00104.png",
+    "00112.png",
+    "00120.png",
+    "00128.png",
+    "00136.png",
+    "00144.png",
+    "00152.png",
+    "00160.png",
+    "00168.png",
+    "00176.png",
+    "00184.png",
+    "00192.png",
+    "00200.png",
+    "00208.png",
+    "00216.png",
+    "00224.png",
+    "00232.png",
+    "00240.png",
+    "00248.png",
+    "00256.png",
+    "00264.png",
+    "00272.png"
+  ],
+  "feature_backend": {
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "threads": 1,
+    "opencl": false
+  },
+  "selection_policy": "one per chronological training bin; top5 quality plus uniform candidate; DP with ORB/F-RANSAC connectivity; minimum10 timeline frames and1px median inlier displacement; no brightness adjustment",
+  "sampling_caveat": "Uses 244 training frames for screening; reconstruction uses only selected10. This changes fixed-stride input identities and is a separate selection ablation.",
+  "native_training": {
+    "seed": 0,
+    "displacement_floor_px": 0,
+    "min_displacement_ratio": 0.005,
+    "num_iterations": 30,
+    "additional_real_only_updates": [
+      300,
+      1000
+    ],
+    "poses": "No provided/reference cameras during reconstruction. Additional refinement freezes estimated cameras.",
+    "comparison": "Both new branches have identical settings. Historical .02-ratio baselines remain separate."
+  },
+  "evaluation": "35 original-resolution full RGB; float32; GS SSIM11/sigma1.5/zero5; LPIPS VGG0.1 explicit2*x-1, normalize=False; one training-only fitted Sim3 per model",
+  "historical_figure": "First/middle/last frozen test views; same GT and native renderer; no image correction",
+  "reproduction": {
+    "dependencies": "Existing i3dgs backend/CUDA extensions plus torch, numpy, opencv-python, pillow, lpips; use standalone scripts with --help",
+    "native_backend": "Use the reviewed i3dgs API with SceneModel/keyframe/optimizer interfaces; not a clean-environment one-command installer",
+    "environment": {
+      "PART2_CUDA_MEMORY_FRACTION": "0.20",
+      "HF_HUB_OFFLINE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "selection_command": "python scripts/select_re10k_keyframes_20261125.py --protocol YOUR_PROTOCOL.json --output NEW_INPUTS",
+    "protocol_schema": {
+      "image_dir": "RGB_DIRECTORY",
+      "full": "ordered244 training names",
+      "sparse": "ordered10 original uniform names",
+      "test": "fixed35 test names",
+      "sha256": "map of all image names to file SHA256"
+    },
+    "training_command": "python scripts/native_launch_part2_quality_20261125.py --repo I3DGS_REPO --working_dir OWN_WORKDIR --megaloc_source MEGALOC_SOURCE --displacement_floor_px 0 --refine_steps 300 1000 --seed 0 --min_displacement 0.005 -s NEW_INPUTS/quality/input -m NEW_MODEL --da3_model_dir OWN_DA3_BASE --viewer_mode none --test_hold -1 --num_iterations 30",
+    "offline_assets": "OWN_WORKDIR/models/cache requires native resolution-specific JIT caches; native DA2-small file under models; read-only poses/submodules helper paths. Preflight all assets before running on a server without outbound access.",
+    "evaluation_command": "python scripts/evaluate_part2_quality_20261125.py --repo I3DGS_REPO --config EVALUATION_CONFIG.json --scene Re10k-1 --variant sparse --models MODEL MODEL/refine_000300 MODEL/refine_001000 --output NEW_EVAL --vgg-cache VGG_CACHE",
+    "evaluation_config_schema": {
+      "repo": "I3DGS_REPO",
+      "frozen_sources": "optional list of path+sha256",
+      "scenes": "list with name, manifest, manifest_sha256, full, sparse, test; evaluation manifest has source_images/reference_source/sha256"
+    },
+    "backup": "Verified local snapshot before each server stage; full model exports, Gaussian Adam arrays/RNG and raw renders archived by SHA after success/failure. Full CUDA optimizer resume is not asserted."
+  },
+  "teacher_papers": "See research_sources.json; recommendations are hypotheses, not measured gains.",
+  "data": "279 author-source unique Re10k images; course-derived244/35 holdout, not Google official per-frame labels; no test frames screened for selection."
+}

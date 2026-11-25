@@ -1,0 +1,26 @@
+{
+  "teacher": "Hao Wang, HKUST(GZ)",
+  "faculty_profile": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/WANG-Hao/haowang",
+  "papers": [
+    {
+      "title": "GraphGS",
+      "url": "https://arxiv.org/abs/2502.17377",
+      "use": "Camera-graph connectivity, multi-view consistency and sampling; current selector is inspired, not a full reproduction"
+    },
+    {
+      "title": "S3PO-GS",
+      "url": "https://3dagentworld.github.io/S3PO-GS/",
+      "use": "Tracking/geometric consistency and scale diagnostics; outdoor SLAM route, not a drop-in indoor i3dgs fix"
+    },
+    {
+      "title": "RegGS",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Cheng_RegGS_Unposed_Sparse_Views_Gaussian_Splatting_with_3DGS_Registration_ICCV_2025_paper.pdf",
+      "use": "Submap registration/Sim3 if pose alignment remains unstable; larger algorithm change"
+    },
+    {
+      "title": "AdaGS (BRPO arXiv revision v2)",
+      "url": "https://arxiv.org/abs/2602.21535v2",
+      "use": "Confidence and multi-view support before generated supervision; prioritize geometry holes first"
+    }
+  ]
+}
