@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "counts": {
+    "mapping": {
+      "mapping_calls": 3,
+      "mapping_requested_iterations": 90,
+      "optimization_step_calls": 90,
+      "gaussian_optimizer_step_successes": 90
+    },
+    "real_only": {
+      "mapping_calls": 0,
+      "mapping_requested_iterations": 0,
+      "optimization_step_calls": 1000,
+      "gaussian_optimizer_step_successes": 1000
+    }
+  },
+  "registered_names": [
+    "00001.png",
+    "00031.png",
+    "00061.png",
+    "00091.png",
+    "00121.png",
+    "00151.png",
+    "00181.png",
+    "00211.png",
+    "00241.png",
+    "00271.png"
+  ],
+  "native_photometric_pose_path_disabled": true,
+  "bootstrap_and_incremental_BA_remain_enabled": true,
+  "note": "lr_poses=0 also selects native plain-Rt storage instead of differentiable6D camera parameters; this is a camera-update-path ablation."
+}

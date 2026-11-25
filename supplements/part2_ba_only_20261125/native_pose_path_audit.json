@@ -1,0 +1,52 @@
+{
+  "configuration": {
+    "scene/scene_model.py": [],
+    "scene/scene_model_trainer.py": [
+      {
+        "line": 97,
+        "text": "            )\n            .float()\n            .cuda()\n        )\n    def optimization_step(self, keyframe_id=None, finetuning=False):\n        if len(self.xyz) == 0:\n            return\n        # Select which keyframe to train on\n        # We train on the latest keyframe with self.use_last_frame_proba probability or a random keyframe otherwise\n        last_kf = self.keyframes[-1]\n        if keyframe_id is None:"
+      },
+      {
+        "line": 194,
+        "text": "\n    @torch.no_grad()\n    def check_and_create_hierarchy(self):\n        n_merged = self.hierarchy.check_and_create_hierarchy(self.keyframes[-1])\n        if n_merged > 0 and getattr(self.args, \"lr_poses\", 0) > 0:\n            # Refining poses against the coarse representation degrades quality. Plain\n            self.args.lr_poses = 0.0\n            for kf in self.keyframes:\n                kf.freeze_pose()\n        if n_merged > 0 or len(self.keyframes) % self.args.training_proba_update_freq == 0:\n            self.update_training_proba()"
+      },
+      {
+        "line": 196,
+        "text": "    def check_and_create_hierarchy(self):\n        n_merged = self.hierarchy.check_and_create_hierarchy(self.keyframes[-1])\n        if n_merged > 0 and getattr(self.args, \"lr_poses\", 0) > 0:\n            # Refining poses against the coarse representation degrades quality. Plain\n            self.args.lr_poses = 0.0\n            for kf in self.keyframes:\n                kf.freeze_pose()\n        if n_merged > 0 or len(self.keyframes) % self.args.training_proba_update_freq == 0:\n            self.update_training_proba()\n\n    @torch.no_grad()"
+      },
+      {
+        "line": 224,
+        "text": "        # Prevent low proba keyframes from being used and send them to CPU\n        thresh = max(self.args.min_training_proba, min_proba)\n        closest_ids_set = set(closest_ids.tolist())\n\n        optimize_test_poses = getattr(self.args, \"lr_poses\", 0) > 0\n\n        def process_keyframe(kf: Keyframe):\n            # Test frames are handled in a second pass (proba from neighbours).\n            if kf.is_test:\n                if not optimize_test_poses:\n                    training_proba[kf.index] = 0.0"
+      }
+    ],
+    "scene/keyframe.py": [
+      {
+        "line": 101,
+        "text": "        # 6D-rotation + translation params so the rasterizer's viewmatrix gradient\n        # reaches the camera; otherwise a plain tensor (zero overhead).\n        self.optimize_pose = (\n            not inference_mode\n            and getattr(args, \"lr_poses\", 0) > 0\n        )\n        if self.optimize_pose:\n            self.rW2C = torch.nn.Parameter(Rt[:3, :2].clone())\n            self.tW2C = torch.nn.Parameter(Rt[:3, 3].clone())\n        else:\n            self.Rt = Rt.clone()"
+      },
+      {
+        "line": 124,
+        "text": "                params[\"colour_corr\"] = {\"val\": self.colour_corr, \"lr\": args.lr_colour_corr}\n            # Refine every keyframe's pose, test frames included (they refine\n            # their own pose but never step the shared scene).\n            if self.optimize_pose:\n                params[\"rW2C\"] = {\"val\": self.rW2C, \"lr\": args.lr_poses}\n                params[\"tW2C\"] = {\"val\": self.tW2C, \"lr\": args.lr_poses}\n\n            self.optimizer = BaseAdam(params, betas=(args.exposure_adam_beta1, args.exposure_adam_beta2))\n            self.num_steps = 0\n\n        self.approx_centre = -Rt[:3, :3].T @ Rt[:3, 3]"
+      },
+      {
+        "line": 125,
+        "text": "            # Refine every keyframe's pose, test frames included (they refine\n            # their own pose but never step the shared scene).\n            if self.optimize_pose:\n                params[\"rW2C\"] = {\"val\": self.rW2C, \"lr\": args.lr_poses}\n                params[\"tW2C\"] = {\"val\": self.tW2C, \"lr\": args.lr_poses}\n\n            self.optimizer = BaseAdam(params, betas=(args.exposure_adam_beta1, args.exposure_adam_beta2))\n            self.num_steps = 0\n\n        self.approx_centre = -Rt[:3, :3].T @ Rt[:3, 3]\n"
+      }
+    ],
+    "args.py": [
+      {
+        "line": 42,
+        "text": "    parser.add_argument('--use_colmap_poses', action='store_true',\n                        help=\"Load COLMAP data for pose and intrinsics initialization\")\n\n    ## Learning Rates\n    parser.add_argument('--lr_poses', type=float, default=1e-5, help=\"Pose learning rate\")\n    parser.add_argument('--position_lr', type=float, default=0.00005, \n                        help=\"Initial position learning rate\")\n    parser.add_argument('--feature_lr', type=float, default=0.01, help=\"Feature learning rate\")\n    parser.add_argument('--opacity_lr', type=float, default=0.1, help=\"Opacity learning rate\")\n    parser.add_argument('--scaling_lr', type=float, default=0.02, help=\"Scaling learning rate\")\n    parser.add_argument('--rotation_lr', type=float, default=0.005, help=\"Rotation learning rate\")"
+      },
+      {
+        "line": 139,
+        "text": "    parser.add_argument('--baseline_thresh', type=float, default=1e2,\n                        help=\"Minimum scale_depth_quantile to baseline ratio required for sufficient parallax\")\n    # Bundle adjustment\n    parser.add_argument('--deterministic_poses', action=argparse.BooleanOptionalAction, default=False,\n                        help=\"Deterministic pose estimation. Slower and incompatible with lr_poses\")\n    parser.add_argument('--ba_min_pts_per_keyframe', type=int, default=50,\n                        help=\"Minimum number of BA points per keyframe required to run optimization\")\n    parser.add_argument('--global_ba_pts_per_keyframe', type=int, default=200,\n                        help=\"Number of points per keyframe to select for global bundle adjustment\")\n    parser.add_argument('--num_global_ba_rounds', type=int, default=0,\n                        help=\"Number of global BA rounds to run each time a keyframe is added\")"
+      }
+    ]
+  },
+  "methods": {
+    "freeze_pose": "def freeze_pose(self):\n        \"\"\"\n        Stop optimizing this keyframe's pose with the Gaussians\n        \"\"\"\n        if not self.optimize_pose:\n            return\n        Rt = torch.eye(4, device=\"cuda\")\n        Rt[:3, :3] = sixD2mtx(self.rW2C)\n        Rt[:3, 3] = self.tW2C\n        self.Rt = Rt\n        self.optimize_pose = False",
+    "get_Rt": "def get_Rt(self):\n        if not self.optimize_pose:\n            return self.Rt\n        # Differentiable 4x4 so gradients reach rW2C / tW2C.\n        Rt = torch.eye(4, device=\"cuda\")\n        Rt[:3, :3] = self.get_R()\n        Rt[:3, 3] = self.get_t()\n        return Rt",
+    "set_Rt": "def set_Rt(self, Rt: torch.Tensor):\n        with torch.no_grad():\n            if self.optimize_pose:\n                self.rW2C.data.copy_(Rt[:3, :2])\n                self.tW2C.data.copy_(Rt[:3, 3])\n            else:\n                self.Rt.copy_(Rt)\n            self.approx_centre = -Rt[:3, :3].T @ Rt[:3, 3]"
+  }
+}

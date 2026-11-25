@@ -1,0 +1,10 @@
+{
+  "hypothesis": "The native photometric camera-update path may reduce sparse-view stability; compare BA-only camera updates without disabling geometric pose estimation",
+  "treatment": "Only --lr_poses 0; keep native DA3 focal bootstrap and all BA estimation enabled. Native plain-Rt storage also replaces differentiable6D pose parameters",
+  "controls": "Same uniform10 RGBs and244/35 split, seeds0/1/2, .005 displacement/floor0, native mapping30 iterations and+300/+1000 real updates; deterministic_poses remainsFalse",
+  "baseline": "Preserved native uniform runs, no warm-start or best-seed selection",
+  "no_target_tuning": true,
+  "execution": "CPU preparation allowed during focal cohort; GPU waits for all six focal trials and945-pair verification, regardless of their numerical outcome",
+  "legacy_seed0_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_170822_637386_part2_quality_evaluate_quality_v1_1ed881",
+  "legacy_seed12_archive": "C:\\pythonfiles\\cv\\final_backups\\20261125_185653_834823_part2_multiseed_validate_2_v1_3ab3e6"
+}

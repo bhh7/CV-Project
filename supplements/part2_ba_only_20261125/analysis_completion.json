@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "source_sha256": "61242ba694b2f23ca74a13e1382b87fb491f51eb24bb0a72bd5b542ed0ee81b5",
+  "outputs_sha256": {
+    "verified_results.json": "88de5a68267764585e28a6875c4e7605baf64d7c6b108ab8cb94b05bd654a2e7",
+    "results.csv": "e1cd7aa4640d3f9c085813c8f8c3aa656caacf002a71d4076f3a6610002c3400",
+    "ba_only_multiseed_comparison.png": "82de28944edf504e0d6bbfc9a65dfedf39402ad7e6a06dd44d41e39d9472b94e"
+  }
+}
