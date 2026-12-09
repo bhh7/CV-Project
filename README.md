@@ -43,9 +43,12 @@ export CV_PROJECT_ROOT="$PWD"
 python -m part1 --help
 python -m part1 prepare --help
 python -m part1 train --help
+python -m part2 --help
+python -m part2 refine --help
+python -m part2 select-keyframes --help
 ```
 
-Part 1 exposes `prepare`, `colmap`, `assemble`, `train`, and `summarize`. For Parts 2 and 3, restore the exact input manifests and scene models before running the entries described in [Reproduction](docs/reproduction.md). Set `RE10K_CORRECTED_MODEL` and `DA3_MODEL_DIR` to the actual restored paths where required. Keep new experiments in separate directories.
+Part 1 exposes `prepare`, `colmap`, `assemble`, `train`, and `summarize`. Part 2 is implemented in `src/part2/` and exposes `refine`, `quality`, `quality-compact`, `evaluate`, `evaluate-quality`, `select-keyframes`, and `check-exports`. Existing `scripts/` paths remain compatible entry points. Version-bound ablation controllers and frozen source remain under `supplements/` as historical evidence. For Parts 2 and 3, restore the exact input manifests and scene models before running the entries described in [Reproduction](docs/reproduction.md). Set `RE10K_CORRECTED_MODEL` and `DA3_MODEL_DIR` to the actual restored paths where required. Keep new experiments in separate directories.
 
 ## Weights and data
 
@@ -58,6 +61,7 @@ Datasets, pretrained weights, raw render/GT pairs, and recoverable training chec
 | Path | Contents |
 |---|---|
 | `src/part1/` | Data preparation, initialization, camera alignment, and the shared 3DGS entry |
+| `src/part2/` | i3dgs runners, keyframe selection, evaluation, and export validation |
 | `src/part3/` | Input protocol, i3dgs import, GeoQuery adapter, and view planning |
 | `scripts/` | Reconstruction, evaluation, plotting, and integrity tools |
 | `configs/` | Recorded experiment and environment configurations |

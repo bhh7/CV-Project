@@ -29,9 +29,9 @@ Verification checks cohort sizes, finite metrics, historical seed-0 identity, di
 | `src/part1/foundation.py` | VGGT and VGGT-Omega inference and geometry export. |
 | `src/part1/geometry.py` | COLMAP I/O, camera conventions, and Sim(3). |
 | `src/part1/gs_entry.py` | Shared 3DGS entry with explicit splits and full intrinsics. |
-| `scripts/launch_i3dgs_refinement.py` | Keyframe thresholds and real-view continuation. |
-| `scripts/evaluate_i3dgs_stages.py` | Native rendering, aligned cameras, and standardized metrics. |
-| `scripts/select_re10k_keyframes_20261125.py` | Training-only quality selection. |
+| `src/part2/refinement.py` | Keyframe thresholds and real-view continuation. |
+| `src/part2/evaluation.py` | Native rendering, aligned cameras, and standardized metrics. |
+| `src/part2/keyframes.py` | Training-only quality selection. |
 | `src/part3/protocol.py` | Input hashes, train/test isolation, interpolation, and consistency weights. |
 | `src/part3/i3dgs_import.py` | Import saved cameras and finest Gaussian leaves. |
 | `src/part3/geoquery_adapter.py` | Frozen offline GeoQuery and camera conversion. |
@@ -45,6 +45,33 @@ Verification checks cohort sizes, finite metrics, historical seed-0 identity, di
 | `supplements/` | Additional camera ablation and selected-R0 source snapshots. |
 
 Historical dates identify source versions. Deployment paths were adapted. Original source hashes and transformations remain in [provenance](../results/provenance.json).
+
+## Part 2 package and compatible entry points
+
+Reusable Part 2 implementations live in `src/part2/`, alongside Parts 1 and 3. The original seven script filenames remain thin compatibility entries and keep their argument interfaces. The package can be used with `PYTHONPATH=src`.
+
+| Command after `python -m part2` | Implementation |
+|---|---|
+| `refine` | `refinement.py` for threshold ablation and cumulative real-view refinement |
+| `quality` | `quality_runner.py` for the quality-selection cohort |
+| `quality-compact` | `compact_runner.py` for compact optimizer exports |
+| `evaluate` | `evaluation.py` for native stage evaluation |
+| `evaluate-quality` | `quality_evaluation.py` for the quality-selection cohort |
+| `select-keyframes` | `keyframes.py` for training-only quality selection |
+| `check-exports` | `export_validation.py` for checkpoint/PLY consistency |
+
+```bash
+PYTHONPATH=src python -m part2 --help
+PYTHONPATH=src python -m part2 refine --help
+PYTHONPATH=src python -m part2 evaluate --help
+PYTHONPATH=src python -m part2 select-keyframes --help
+```
+
+Supply the real backend with `--repo` and explicit experiment paths where required. Keyframe selection also needs OpenCV, evaluation needs the GPU metric environment, and export validation needs PyTorch. The package does not vendor upstream i3dgs.
+
+The implementation bodies were moved without algorithm changes. Their new `__file__` paths identify the package modules in newly recorded source hashes. Record fresh bindings for new runs rather than reusing historical source hashes. No historical metrics or frozen source were modified.
+
+Files in `supplements/part2_*/source/` are immutable experiment snapshots, not the normal package entry points. Some retain original deployment-relative paths and receipt checks and require their historical environment to run. They are preserved for traceability rather than moved into the live package.
 
 ## GPU setup and weights
 
