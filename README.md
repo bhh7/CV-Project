@@ -72,7 +72,13 @@ Datasets, pretrained weights, raw render/GT pairs, and recoverable training chec
 
 Retained documentation is limited to this guide, the [Reproduction instructions](docs/reproduction.md), the [Evaluation protocol](docs/evaluation.md), the [Result index](results/README.md), and [Third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Videos and evaluation scope
+## Final presentation video
+
+[![Watch the project presentation](assets/figures/final_showcase_preview.png)](assets/videos/final_showcase/Final_Presentation.mp4)
+
+[Download the final MP4](assets/videos/final_showcase/Final_Presentation.mp4). The four-minute presentation connects Tasks A, B, and C through reconstruction images, animated charts, and comparison videos, with English narration.
+
+## Earlier videos and evaluation scope
 
 [Historical videos.zip](assets/videos/historical_20261118/videos.zip) contains three comparison videos for Canvas submission. Its [manifest](assets/videos/historical_20261118/manifest.json) identifies the historical models. These videos predate the final controls and are not visual evidence for later experiments.
 
