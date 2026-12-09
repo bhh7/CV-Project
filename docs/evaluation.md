@@ -1,46 +1,46 @@
-# 评测协议与比较边界
+# Evaluation protocol
 
-[← 项目首页](../README.md)
+[Project guide](../README.md)
 
-## 数据与隔离
+## Data isolation
 
-冻结有序 train/sparse/test 名单，同时检查文件 SHA256 与解码 RGB SHA256，避免不同文件名下的相同画面泄漏。测试相机只能进入评测；对齐仅拟合已保存训练相机的一次全局 Sim(3)，不能逐测试视角调姿态或颜色。
+Freeze ordered train, sparse, and test lists. Check file SHA256 and decoded-RGB SHA256 to detect identical images under different names. Test cameras are used only for evaluation. Fit one global Sim(3) to corresponding saved training-camera centers. Do not optimize poses or colors separately for test views.
 
-Re10k 修正源含 279 张唯一画面，244/35 为课程派生划分。旧课程包重复版本不进入当前 Part 1 表。额外场景遵循各自冻结的 manifest。
+The corrected Re10k source contains 279 unique images. Its 244/35 split is course-derived. The original duplicate-containing version is excluded from the current Part 1 table. Optional scenes follow their frozen manifests.
 
-## 图像指标
+## Image metrics
 
-| 指标 | 口径 |
+| Metric | Definition |
 |---|---|
-| PSNR ↑ | RGB [0,1]，逐图 MSE 转为 dB，再对图像取均值 |
-| SSIM ↑ | 固定 3DGS 实现，Gaussian window 11、sigma 1.5、zero padding 5 |
-| LPIPS ↓ | VGG16 ImageNet1K V1，v0.1 VGG 校准；显式 `2*x-1`，适用接口 `normalize=False` |
-| 数值计算 | float32；评测关闭 AMP/TF32 |
-| 主实验图像 | 保存的 RGB8、原测试分辨率、完整 RGB；不裁剪、加 mask、缩放或校色 |
+| PSNR | RGB in [0,1]. Convert each image's MSE to dB, then average image scores. |
+| SSIM | Standard 3DGS implementation with an 11-pixel Gaussian window, sigma 1.5, and zero-padding 5. |
+| LPIPS | VGG16 ImageNet1K V1 and VGG v0.1 calibration weights. Explicitly apply `2*x-1` and use `normalize=False` where supported. |
+| Precision | float32 with AMP and TF32 disabled during metric evaluation. |
+| Images | Saved RGB8 at the original test resolution, full RGB without cropping, masking, resizing, or color correction. |
 
-旧 Part 1 LPIPS 用 [0,1] 直接输入，与新标准不兼容，不用于跨方法比较。新表只保留统一口径。DA3 诊断前向使用 BF16，是模型推理设置；保存深度和之后的评测为 float32，不能将整条链声称为全 float32。
+Old Part 1 LPIPS values computed by feeding [0,1] inputs directly are incompatible with this convention. Current tables use corrected values. DA3 diagnostic inference used BF16, while saved depth and subsequent evaluation used float32. The entire inference chain was not float32.
 
-## 哪些数值不能直接混合
+## Comparison boundaries
 
-| 两类结果 | 原因 |
+| Cohorts | Reason to keep them separate |
 |---|---|
-| 原始重复 Re10k vs 修正源 | 图像内容和泄漏状态不同 |
-| Re10k 5-camera vs 10-camera | 输入相机接纳与估计、评测坐标映射发生变化 |
-| Part 2 vs Part 3 R0 | 层级 LOD 渲染与固定最细叶节点渲染不同 |
-| development vs final test | 图像集合与诊断分辨率不同；前者用于方法分析 |
-| 组员旧第三轮 Re10k vs 当前主实验 | 旧 5-camera 起点，不能据绝对数值排名 |
-| gated vs control 的算力 | 更新数相同，但真实样本量与生成成本不同 |
+| Original and corrected Re10k | Different content and leakage status. |
+| Five-camera and ten-camera Re10k | Different retained observations, estimated cameras, and evaluation alignment. |
+| Native Part 2 and Part 3 R0 | Hierarchical LOD rendering versus a fixed finest-leaf representation. |
+| Development and final test | Different image lists and diagnostic resolutions. |
+| Historical teammate Round 3 and current controls | Different Re10k starting maps. |
+| Gated and Real-only compute | Equal update counts do not match real-image exposure or diffusion cost. |
 
-Part 2 corrected Re10k native 指标约 15.821/.57789/.27748；Part 3 转换后的 R0 为 15.476/.56699/.28049。两者差异不是记录错误，不能把转换造成的差异写成方法增益。
+The earlier corrected Re10k native result is approximately 15.821/.57789/.27748, while its converted Part 3 R0 is 15.476/.56699/.28049. This difference reflects conversion, not an optimization gain. The later quality-selected cohort has separate inputs and results in `part3_selected_R0_20261125.csv`.
 
-## 位姿、覆盖和时间
+## Pose, coverage, and timing
 
-ATE 是保存训练关键帧上的对齐误差；参考坐标没有确认米制，不能写成 meters，也不能称为所有输入帧 ATE。Re10k 相机是作者估计的参考，不是传感器真值。`alpha > .95` 只表示渲染不透明度占据代理，不代表真实三维完整度。
+ATE measures alignment error over saved training keyframes, not every supplied input. Its reference units are not established as meters. Re10k reference cameras are author estimates rather than sensor ground truth. Coverage defined by `alpha > .95` is an opacity proxy and does not establish geometric completeness.
 
-共享 GPU 的 wall-clock 记录受负载影响，当前发布不据这些记录宣布严格速度胜负。比较优化预算时同时报告输入/保存帧数、Gaussian 数、更新数、生成调用次数与分辨率。若之后需要速度表，应在受控负载下分阶段测量并披露等待、初始化和评测是否计入。
+Wall-clock measurements on the shared GPU depend on other workloads. They are not a controlled speed benchmark. Comparisons should identify input and retained-camera counts, Gaussian counts, optimization steps, generation calls, resolution, and timing boundaries.
 
-## 证据来源
+## Provenance
 
-[provenance.json](../results/provenance.json) 记录原始材料标识、SHA256 与公开变换。Part 1 的 18 组结果来自项目成员提供的重评测汇总，本公开包没有其完整 90 阶段原始文件；另外三组 Re10k 有本地重评测表。不要把这两种来源都称为本次重新运行验证。
+[provenance.json](../results/provenance.json) binds historical sources and published transformations. Eighteen Part 1 final rows come from the team's confirmed remeasurement summary. Complete raw data for all 90 stages are not included. The three corrected Re10k runs have separate local reevaluation records.
 
-公开 CSV 足以重画汇总图，不足以重算每一项图像指标。重算还需要原始 render/GT 配对、manifest、相机映射、固定权重与完整环境；它们留在私有恢复备份中。
+Published CSVs support summary plots. Recomputing image metrics also requires original render/GT pairs, manifests, camera mappings, fixed weights, and the evaluation environment retained in recovery backups.

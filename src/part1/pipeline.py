@@ -87,31 +87,31 @@ def verify_images(folder, names, fingerprints):
     for name in names:
         actual = hashlib.sha256((folder / name).read_bytes()).hexdigest()
         if actual != fingerprints[name]:
-            raise ValueError(f"{name}: 图像已改变，与冻结的manifest不一致。")
+            raise ValueError(f"{name}: Image content differs from the frozen manifest.")
 
 
 def prepare(args):
     scene, images = args.scene.resolve(), args.images.resolve()
     if (scene / "manifest.json").exists():
-        raise FileExistsError("场景已存在；请为不同协议指定新的 --scene，避免覆盖旧实验。")
+        raise FileExistsError("Scene already exists. Use a new --scene for a different protocol to preserve prior experiments.")
     if args.holdout < 2:
         raise ValueError("holdout must be >= 2")
     reference = read_model(args.reference)
     validate_pinhole(reference)
     names = image_names(images)
     if len(names) < 6:
-        raise ValueError("至少需要6张图片；正式Part1使用完整dense序列。")
+        raise ValueError("At least six images are required. Formal Part 1 runs use the complete dense sequence.")
     ref_by_name = {i["name"]: i for i in reference["images"].values()}
     if len(ref_by_name) != len(reference["images"]):
         raise ValueError("duplicate reference image names")
     if set(names) - set(ref_by_name):
-        raise ValueError(f"参考相机缺少图像: {sorted(set(names)-set(ref_by_name))[:10]}")
+        raise ValueError(f"Reference cameras are missing images: {sorted(set(names)-set(ref_by_name))[:10]}")
     fingerprints = {}
     for name in names:
         cam = reference["cameras"][ref_by_name[name]["camera_id"]]
         with Image.open(images / name) as im:
             if im.size != (cam["width"], cam["height"]):
-                raise ValueError(f"{name}: 图像尺寸与参考K不匹配；请先正确缩放K或使用对应图像。")
+                raise ValueError(f"{name}: Image dimensions do not match reference K. Rescale K correctly or use the matching images.")
         fingerprints[name] = hashlib.sha256((images / name).read_bytes()).hexdigest()
     test = names[::args.holdout]
     train = [n for n in names if n not in set(test)]
@@ -140,7 +140,7 @@ def colmap(args):
     verify_images(scene / "train/images", m["train"], m["sha256"])
     dest = scene / "colmap"
     if dest.exists():
-        raise FileExistsError("COLMAP目录已存在；保留失败日志，重试请使用新的scene或手动移走该目录。")
+        raise FileExistsError("COLMAP directory already exists. Preserve failure logs and retry in a new scene or archive that directory first.")
     dest.mkdir(parents=True)
     sparse = dest / "raw_sparse"
     sparse.mkdir()
@@ -171,7 +171,7 @@ def colmap(args):
     registered = {i["name"] for i in model["images"].values()}
     missing = set(m["train"]) - registered
     if missing:
-        raise RuntimeError(f"COLMAP未注册{len(missing)}个训练视角；禁止静默改变数据协议: {sorted(missing)[:10]}")
+        raise RuntimeError(f"COLMAP failed to register {len(missing)} training views. The data protocol must not change silently: {sorted(missing)[:10]}")
     write_model_text(model, dest / "sparse/0")
     version = subprocess.run([binary, "-h"], capture_output=True, text=True)
     save_json(dest / "initialization.json", {"method": "colmap", "initialization_seconds": time.perf_counter()-started,
@@ -218,12 +218,12 @@ def assemble(args):
     validate_pinhole(estimated)
     by_name = {i["name"]: i for i in estimated["images"].values()}
     if set(by_name) != set(m["train"]):
-        raise ValueError("初始化camera集合必须恰好等于训练集（不能含测试图，不能丢帧）。")
+        raise ValueError("Initialization cameras must exactly match training images, with no test images or missing frames.")
     initialization = scene / "colmap/initialization.json" if args.method == "colmap" else args.model.with_suffix(".json")
     if initialization.exists():
         init_meta = load_json(initialization)
         if "method" in init_meta and init_meta["method"] != args.method:
-            raise ValueError("初始化元数据的method与指定分支不一致。")
+            raise ValueError("Initialization metadata method differs from the requested branch.")
     ec, rc = camera_centers(estimated), camera_centers(reference)
     scale, rotation, translation = fit_sim3(np.array([ec[n] for n in m["train"]]),
                                            np.array([rc[n] for n in m["train"]]))
@@ -231,7 +231,7 @@ def assemble(args):
     aligned = transform_model(estimated, scale, rotation, translation)
     points = list(aligned["points3D"].values())
     if not points:
-        raise ValueError("初始化点云为空")
+        raise ValueError("Initialization point cloud is empty")
     if args.max_points <= 0:
         raise ValueError("max_points must be positive")
     if len(points) > args.max_points:
@@ -254,7 +254,7 @@ def assemble(args):
         merged["points3D"][idx] = point
     dest = scene / "prepared" / args.method
     if dest.exists():
-        raise FileExistsError(f"拒绝覆盖已有初始化: {dest}")
+        raise FileExistsError(f"Refusing to overwrite existing initialization: {dest}")
     write_model_text(merged, dest / "sparse/0")
     # Keep all photometric targets identical to the original reference image set.
     copy_images(Path(m["source_images"]), dest / "images", m["all"], mode=m.get("image_mode", "copy"))
@@ -312,11 +312,11 @@ def train(args):
     if (dest / "run.json").exists():
         previous = load_json(dest / "run.json")
         if previous["status"] == "complete" or not (args.start_checkpoint or restart):
-            raise FileExistsError("已有run.json；失败任务可指定 --start-checkpoint 恢复，其他情况请换scene。")
+            raise FileExistsError("run.json already exists. Resume a failed run with --start-checkpoint or use a new scene.")
         if restart and previous.get("status") != "failed":
             raise ValueError("--restart-failed requires a recorded failed run")
         if previous["iterations"] != args.iterations or previous["resolution"] != args.resolution:
-            raise ValueError("恢复时必须使用原训练配置。")
+            raise ValueError("Resuming requires the original training configuration.")
         if restart and (blockers := restart_blockers(dest)):
             raise FileExistsError("Refusing automatic restart: recoverable or evaluated outputs exist: "
                                   + ", ".join(blockers[:5]))
